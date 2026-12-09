@@ -1,0 +1,425 @@
+{
+  "frames": {
+    "foundry-beams/radiant/light-1": {
+      "frame": {
+        "x": 395,
+        "y": 67,
+        "w": 264,
+        "h": 54
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 137,
+        "w": 264,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4997448,
+        "y": 0.517626
+      }
+    },
+    "foundry-beams/radiant/light-2": {
+      "frame": {
+        "x": 207,
+        "y": 413,
+        "w": 275,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 130,
+        "w": 275,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4907639,
+        "y": 0.5173736
+      }
+    },
+    "foundry-beams/radiant/light-3": {
+      "frame": {
+        "x": 229,
+        "y": 163,
+        "w": 272,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 126,
+        "w": 272,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4902431,
+        "y": 0.5183205
+      }
+    },
+    "foundry-beams/radiant/light-4": {
+      "frame": {
+        "x": 395,
+        "y": 2,
+        "w": 259,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 132,
+        "w": 259,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4753942,
+        "y": 0.5168887
+      }
+    },
+    "foundry-beams/radiant/sparkle-1": {
+      "frame": {
+        "x": 591,
+        "y": 338,
+        "w": 77,
+        "h": 83
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 119,
+        "y": 118,
+        "w": 77,
+        "h": 83
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.499919,
+        "y": 0.5087035
+      }
+    },
+    "foundry-beams/radiant/sparkle-2": {
+      "frame": {
+        "x": 486,
+        "y": 372,
+        "w": 101,
+        "h": 105
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 104,
+        "y": 107,
+        "w": 101,
+        "h": 105
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4982713,
+        "y": 0.5091367
+      }
+    },
+    "foundry-beams/radiant/sparkle-3": {
+      "frame": {
+        "x": 382,
+        "y": 240,
+        "w": 123,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 97,
+        "w": 123,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4995721,
+        "y": 0.5099283
+      }
+    },
+    "foundry-beams/radiant/sparkle-4": {
+      "frame": {
+        "x": 609,
+        "y": 125,
+        "w": 93,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 110,
+        "y": 111,
+        "w": 93,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4994228,
+        "y": 0.5084318
+      }
+    },
+    "foundry-beams/radiant/mote-1": {
+      "frame": {
+        "x": 591,
+        "y": 425,
+        "w": 80,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 119,
+        "y": 113,
+        "w": 80,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4926452,
+        "y": 0.4772374
+      }
+    },
+    "foundry-beams/radiant/mote-2": {
+      "frame": {
+        "x": 509,
+        "y": 239,
+        "w": 98,
+        "h": 95
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 97,
+        "y": 120,
+        "w": 98,
+        "h": 95
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4473876,
+        "y": 0.5402072
+      }
+    },
+    "foundry-beams/radiant/mote-3": {
+      "frame": {
+        "x": 505,
+        "y": 125,
+        "w": 100,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 112,
+        "y": 104,
+        "w": 100,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5040344,
+        "y": 0.4895242
+      }
+    },
+    "foundry-beams/radiant/mote-4": {
+      "frame": {
+        "x": 663,
+        "y": 2,
+        "w": 87,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 108,
+        "y": 126,
+        "w": 87,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.469812,
+        "y": 0.5183951
+      }
+    },
+    "foundry-beams/radiant/source-1": {
+      "frame": {
+        "x": 229,
+        "y": 2,
+        "w": 162,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 77,
+        "y": 78,
+        "w": 162,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5055533,
+        "y": 0.4937754
+      }
+    },
+    "foundry-beams/radiant/source-2": {
+      "frame": {
+        "x": 2,
+        "y": 241,
+        "w": 201,
+        "h": 201
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 59,
+        "w": 201,
+        "h": 201
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5015348,
+        "y": 0.4910175
+      }
+    },
+    "foundry-beams/radiant/source-3": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 223,
+        "h": 235
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 48,
+        "y": 42,
+        "w": 223,
+        "h": 235
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5030696,
+        "y": 0.4989007
+      }
+    },
+    "foundry-beams/radiant/source-4": {
+      "frame": {
+        "x": 207,
+        "y": 241,
+        "w": 171,
+        "h": 168
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 75,
+        "w": 171,
+        "h": 168
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5044977,
+        "y": 0.4972401
+      }
+    }
+  },
+  "animations": {
+    "light": [
+      "foundry-beams/radiant/light-1",
+      "foundry-beams/radiant/light-2",
+      "foundry-beams/radiant/light-3",
+      "foundry-beams/radiant/light-4"
+    ],
+    "sparkle": [
+      "foundry-beams/radiant/sparkle-1",
+      "foundry-beams/radiant/sparkle-2",
+      "foundry-beams/radiant/sparkle-3",
+      "foundry-beams/radiant/sparkle-4"
+    ],
+    "mote": [
+      "foundry-beams/radiant/mote-1",
+      "foundry-beams/radiant/mote-2",
+      "foundry-beams/radiant/mote-3",
+      "foundry-beams/radiant/mote-4"
+    ],
+    "source": [
+      "foundry-beams/radiant/source-1",
+      "foundry-beams/radiant/source-2",
+      "foundry-beams/radiant/source-3",
+      "foundry-beams/radiant/source-4"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams",
+    "version": "0.8.21",
+    "image": "radiant-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 512
+    },
+    "scale": "1"
+  }
+}

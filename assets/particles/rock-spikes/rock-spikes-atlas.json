@@ -1,0 +1,825 @@
+{
+  "frames": {
+    "foundry-beams/rock-spikes/shapes-0-0": {
+      "frame": {
+        "x": 244,
+        "y": 1969,
+        "w": 255,
+        "h": 253
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 16,
+        "w": 255,
+        "h": 253
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-0-1": {
+      "frame": {
+        "x": 541,
+        "y": 1680,
+        "w": 287,
+        "h": 233
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 26,
+        "w": 287,
+        "h": 233
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-0-2": {
+      "frame": {
+        "x": 2,
+        "y": 1422,
+        "w": 265,
+        "h": 262
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 11,
+        "w": 265,
+        "h": 262
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-0-3": {
+      "frame": {
+        "x": 559,
+        "y": 1146,
+        "w": 273,
+        "h": 266
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 9,
+        "w": 273,
+        "h": 266
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-1-0": {
+      "frame": {
+        "x": 290,
+        "y": 1183,
+        "w": 264,
+        "h": 269
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 8,
+        "w": 264,
+        "h": 269
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-1-1": {
+      "frame": {
+        "x": 2,
+        "y": 2231,
+        "w": 291,
+        "h": 205
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 40,
+        "w": 291,
+        "h": 205
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-1-2": {
+      "frame": {
+        "x": 293,
+        "y": 898,
+        "w": 262,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 2,
+        "w": 262,
+        "h": 281
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-1-3": {
+      "frame": {
+        "x": 2,
+        "y": 2440,
+        "w": 259,
+        "h": 228
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 28,
+        "w": 259,
+        "h": 228
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-2-0": {
+      "frame": {
+        "x": 2,
+        "y": 1688,
+        "w": 252,
+        "h": 262
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 11,
+        "w": 252,
+        "h": 262
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-2-1": {
+      "frame": {
+        "x": 265,
+        "y": 2440,
+        "w": 274,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 42,
+        "w": 274,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-2-2": {
+      "frame": {
+        "x": 527,
+        "y": 1917,
+        "w": 268,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 21,
+        "w": 268,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-2-3": {
+      "frame": {
+        "x": 558,
+        "y": 1416,
+        "w": 266,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 12,
+        "w": 266,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-3-0": {
+      "frame": {
+        "x": 2,
+        "y": 1954,
+        "w": 238,
+        "h": 273
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28,
+        "y": 6,
+        "w": 238,
+        "h": 273
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-3-1": {
+      "frame": {
+        "x": 2,
+        "y": 1162,
+        "w": 284,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 14,
+        "w": 284,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-3-2": {
+      "frame": {
+        "x": 503,
+        "y": 2163,
+        "w": 266,
+        "h": 234
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 25,
+        "w": 266,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/shapes-3-3": {
+      "frame": {
+        "x": 258,
+        "y": 1716,
+        "w": 265,
+        "h": 249
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 18,
+        "w": 265,
+        "h": 249
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 284
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/mark-0-0": {
+      "frame": {
+        "x": 592,
+        "y": 603,
+        "w": 271,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 13,
+        "w": 271,
+        "h": 281
+      },
+      "sourceSize": {
+        "w": 322,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/mark-0-1": {
+      "frame": {
+        "x": 564,
+        "y": 888,
+        "w": 297,
+        "h": 254
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 23,
+        "w": 297,
+        "h": 254
+      },
+      "sourceSize": {
+        "w": 322,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/mark-0-2": {
+      "frame": {
+        "x": 2,
+        "y": 312,
+        "w": 290,
+        "h": 279
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 6,
+        "w": 290,
+        "h": 279
+      },
+      "sourceSize": {
+        "w": 322,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/mark-0-3": {
+      "frame": {
+        "x": 2,
+        "y": 898,
+        "w": 287,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 32,
+        "y": 17,
+        "w": 287,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 322,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-1-0": {
+      "frame": {
+        "x": 291,
+        "y": 613,
+        "w": 269,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 18,
+        "w": 269,
+        "h": 281
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-1-1": {
+      "frame": {
+        "x": 608,
+        "y": 2,
+        "w": 302,
+        "h": 298
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 5,
+        "w": 302,
+        "h": 298
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-1-2": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 301,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 2,
+        "w": 301,
+        "h": 306
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-1-3": {
+      "frame": {
+        "x": 307,
+        "y": 2,
+        "w": 297,
+        "h": 305
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 6,
+        "w": 297,
+        "h": 305
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-2-0": {
+      "frame": {
+        "x": 608,
+        "y": 304,
+        "w": 292,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 12,
+        "w": 292,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-2-1": {
+      "frame": {
+        "x": 2,
+        "y": 595,
+        "w": 285,
+        "h": 279
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 21,
+        "w": 285,
+        "h": 279
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-2-2": {
+      "frame": {
+        "x": 307,
+        "y": 311,
+        "w": 281,
+        "h": 298
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 8,
+        "w": 281,
+        "h": 298
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/haze-2-3": {
+      "frame": {
+        "x": 271,
+        "y": 1456,
+        "w": 266,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 31,
+        "w": 266,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/chips-3-0": {
+      "frame": {
+        "x": 799,
+        "y": 1917,
+        "w": 222,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49,
+        "y": 79,
+        "w": 222,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/chips-3-1": {
+      "frame": {
+        "x": 799,
+        "y": 2084,
+        "w": 218,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 51,
+        "y": 83,
+        "w": 218,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/chips-3-2": {
+      "frame": {
+        "x": 265,
+        "y": 2644,
+        "w": 237,
+        "h": 165
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 46,
+        "y": 77,
+        "w": 237,
+        "h": 165
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/rock-spikes/chips-3-3": {
+      "frame": {
+        "x": 506,
+        "y": 2644,
+        "w": 219,
+        "h": 149
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 46,
+        "y": 90,
+        "w": 219,
+        "h": 149
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "animations": {
+    "shapes": [
+      "foundry-beams/rock-spikes/shapes-0-0",
+      "foundry-beams/rock-spikes/shapes-0-1",
+      "foundry-beams/rock-spikes/shapes-0-2",
+      "foundry-beams/rock-spikes/shapes-0-3",
+      "foundry-beams/rock-spikes/shapes-1-0",
+      "foundry-beams/rock-spikes/shapes-1-1",
+      "foundry-beams/rock-spikes/shapes-1-2",
+      "foundry-beams/rock-spikes/shapes-1-3",
+      "foundry-beams/rock-spikes/shapes-2-0",
+      "foundry-beams/rock-spikes/shapes-2-1",
+      "foundry-beams/rock-spikes/shapes-2-2",
+      "foundry-beams/rock-spikes/shapes-2-3",
+      "foundry-beams/rock-spikes/shapes-3-0",
+      "foundry-beams/rock-spikes/shapes-3-1",
+      "foundry-beams/rock-spikes/shapes-3-2",
+      "foundry-beams/rock-spikes/shapes-3-3"
+    ],
+    "mark": [
+      "foundry-beams/rock-spikes/mark-0-0",
+      "foundry-beams/rock-spikes/mark-0-1",
+      "foundry-beams/rock-spikes/mark-0-2",
+      "foundry-beams/rock-spikes/mark-0-3"
+    ],
+    "haze": [
+      "foundry-beams/rock-spikes/haze-1-0",
+      "foundry-beams/rock-spikes/haze-1-1",
+      "foundry-beams/rock-spikes/haze-1-2",
+      "foundry-beams/rock-spikes/haze-1-3",
+      "foundry-beams/rock-spikes/haze-2-0",
+      "foundry-beams/rock-spikes/haze-2-1",
+      "foundry-beams/rock-spikes/haze-2-2",
+      "foundry-beams/rock-spikes/haze-2-3"
+    ],
+    "chips": [
+      "foundry-beams/rock-spikes/chips-3-0",
+      "foundry-beams/rock-spikes/chips-3-1",
+      "foundry-beams/rock-spikes/chips-3-2",
+      "foundry-beams/rock-spikes/chips-3-3"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams authoring",
+    "version": "0.8.21",
+    "image": "rock-spikes-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 2816
+    },
+    "scale": "1"
+  }
+}

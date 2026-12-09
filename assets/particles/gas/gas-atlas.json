@@ -1,0 +1,423 @@
+{
+  "frames": {
+    "foundry-beams/gas/guide-00": {
+      "frame": {
+        "x": 265,
+        "y": 711,
+        "w": 255,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 35,
+        "y": 190,
+        "w": 255,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.525684,
+        "y": 0.66499438
+      }
+    },
+    "foundry-beams/gas/guide-01": {
+      "frame": {
+        "x": 2,
+        "y": 711,
+        "w": 259,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 185,
+        "w": 259,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.52963717,
+        "y": 0.66904012
+      }
+    },
+    "foundry-beams/gas/guide-02": {
+      "frame": {
+        "x": 277,
+        "y": 631,
+        "w": 261,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 175,
+        "w": 261,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.52360289,
+        "y": 0.67013366
+      }
+    },
+    "foundry-beams/gas/guide-03": {
+      "frame": {
+        "x": 2,
+        "y": 620,
+        "w": 271,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 164,
+        "w": 271,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.51842556,
+        "y": 0.66914482
+      }
+    },
+    "foundry-beams/gas/rolling-00": {
+      "frame": {
+        "x": 284,
+        "y": 158,
+        "w": 277,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 129,
+        "w": 277,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.49582349,
+        "y": 0.64749178
+      }
+    },
+    "foundry-beams/gas/rolling-01": {
+      "frame": {
+        "x": 282,
+        "y": 2,
+        "w": 281,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 119,
+        "w": 281,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.49302457,
+        "y": 0.63826342
+      }
+    },
+    "foundry-beams/gas/rolling-02": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 276,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 118,
+        "w": 276,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.49397995,
+        "y": 0.64366551
+      }
+    },
+    "foundry-beams/gas/rolling-03": {
+      "frame": {
+        "x": 2,
+        "y": 162,
+        "w": 278,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 121,
+        "w": 278,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.495066,
+        "y": 0.64431043
+      }
+    },
+    "foundry-beams/gas/rolling-04": {
+      "frame": {
+        "x": 567,
+        "y": 2,
+        "w": 281,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 111,
+        "w": 281,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.50358588,
+        "y": 0.61134831
+      }
+    },
+    "foundry-beams/gas/rolling-05": {
+      "frame": {
+        "x": 2,
+        "y": 470,
+        "w": 281,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 113,
+        "w": 281,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.4960218,
+        "y": 0.60821832
+      }
+    },
+    "foundry-beams/gas/rolling-06": {
+      "frame": {
+        "x": 567,
+        "y": 157,
+        "w": 284,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 115,
+        "w": 284,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.52692608,
+        "y": 0.61671046
+      }
+    },
+    "foundry-beams/gas/rolling-07": {
+      "frame": {
+        "x": 2,
+        "y": 320,
+        "w": 283,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 112,
+        "w": 283,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.51107716,
+        "y": 0.61597341
+      }
+    },
+    "foundry-beams/gas/puff-00": {
+      "frame": {
+        "x": 489,
+        "y": 467,
+        "w": 189,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 70,
+        "y": 96,
+        "w": 189,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.51116155,
+        "y": 0.54982864
+      }
+    },
+    "foundry-beams/gas/puff-01": {
+      "frame": {
+        "x": 486,
+        "y": 307,
+        "w": 190,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 87,
+        "w": 190,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.52532286,
+        "y": 0.54823618
+      }
+    },
+    "foundry-beams/gas/puff-02": {
+      "frame": {
+        "x": 287,
+        "y": 470,
+        "w": 198,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 84,
+        "w": 198,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.52492903,
+        "y": 0.54170344
+      }
+    },
+    "foundry-beams/gas/puff-03": {
+      "frame": {
+        "x": 289,
+        "y": 300,
+        "w": 193,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 85,
+        "w": 193,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.51771709,
+        "y": 0.54343878
+      }
+    }
+  },
+  "animations": {
+    "guide": [
+      "foundry-beams/gas/guide-00",
+      "foundry-beams/gas/guide-01",
+      "foundry-beams/gas/guide-02",
+      "foundry-beams/gas/guide-03"
+    ],
+    "rolling": [
+      "foundry-beams/gas/rolling-00",
+      "foundry-beams/gas/rolling-01",
+      "foundry-beams/gas/rolling-02",
+      "foundry-beams/gas/rolling-03",
+      "foundry-beams/gas/rolling-04",
+      "foundry-beams/gas/rolling-05",
+      "foundry-beams/gas/rolling-06",
+      "foundry-beams/gas/rolling-07"
+    ],
+    "puff": [
+      "foundry-beams/gas/puff-00",
+      "foundry-beams/gas/puff-01",
+      "foundry-beams/gas/puff-02",
+      "foundry-beams/gas/puff-03"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams",
+    "version": "0.8.21",
+    "image": "gas-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 768
+    },
+    "scale": "1"
+  }
+}

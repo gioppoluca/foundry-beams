@@ -1,0 +1,425 @@
+{
+  "frames": {
+    "foundry-beams/lightning/leader-1": {
+      "frame": {
+        "x": 285,
+        "y": 200,
+        "w": 291,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 119,
+        "w": 291,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5073108,
+        "y": 0.5546535
+      }
+    },
+    "foundry-beams/lightning/leader-2": {
+      "frame": {
+        "x": 298,
+        "y": 576,
+        "w": 288,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 109,
+        "w": 288,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4997164,
+        "y": 0.5559075
+      }
+    },
+    "foundry-beams/lightning/leader-3": {
+      "frame": {
+        "x": 284,
+        "y": 446,
+        "w": 294,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 101,
+        "w": 294,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4856019,
+        "y": 0.5537845
+      }
+    },
+    "foundry-beams/lightning/leader-4": {
+      "frame": {
+        "x": 2,
+        "y": 619,
+        "w": 292,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 106,
+        "w": 292,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4798334,
+        "y": 0.5537856
+      }
+    },
+    "foundry-beams/lightning/fork-1": {
+      "frame": {
+        "x": 2,
+        "y": 446,
+        "w": 278,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 60,
+        "w": 278,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5190404,
+        "y": 0.4804871
+      }
+    },
+    "foundry-beams/lightning/fork-2": {
+      "frame": {
+        "x": 274,
+        "y": 2,
+        "w": 280,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 46,
+        "w": 280,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4939873,
+        "y": 0.486608
+      }
+    },
+    "foundry-beams/lightning/fork-3": {
+      "frame": {
+        "x": 2,
+        "y": 230,
+        "w": 279,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 49,
+        "w": 279,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4894168,
+        "y": 0.4862453
+      }
+    },
+    "foundry-beams/lightning/fork-4": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 268,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 31,
+        "w": 268,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4784216,
+        "y": 0.4804434
+      }
+    },
+    "foundry-beams/lightning/spark-1": {
+      "frame": {
+        "x": 285,
+        "y": 314,
+        "w": 138,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 90,
+        "y": 90,
+        "w": 138,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5189007,
+        "y": 0.4962573
+      }
+    },
+    "foundry-beams/lightning/spark-2": {
+      "frame": {
+        "x": 721,
+        "y": 160,
+        "w": 151,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79,
+        "y": 83,
+        "w": 151,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5123322,
+        "y": 0.4891397
+      }
+    },
+    "foundry-beams/lightning/spark-3": {
+      "frame": {
+        "x": 717,
+        "y": 342,
+        "w": 151,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 77,
+        "w": 151,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5104633,
+        "y": 0.4908315
+      }
+    },
+    "foundry-beams/lightning/spark-4": {
+      "frame": {
+        "x": 558,
+        "y": 2,
+        "w": 161,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 79,
+        "w": 161,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4856742,
+        "y": 0.4907406
+      }
+    },
+    "foundry-beams/lightning/contact-1": {
+      "frame": {
+        "x": 723,
+        "y": 2,
+        "w": 134,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 157,
+        "y": 57,
+        "w": 134,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.4505361
+      }
+    },
+    "foundry-beams/lightning/contact-2": {
+      "frame": {
+        "x": 580,
+        "y": 160,
+        "w": 137,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 156,
+        "y": 45,
+        "w": 137,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4984026,
+        "y": 0.4504252
+      }
+    },
+    "foundry-beams/lightning/contact-3": {
+      "frame": {
+        "x": 582,
+        "y": 342,
+        "w": 131,
+        "h": 186
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 156,
+        "y": 48,
+        "w": 131,
+        "h": 186
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4984026,
+        "y": 0.4534833
+      }
+    },
+    "foundry-beams/lightning/contact-4": {
+      "frame": {
+        "x": 590,
+        "y": 532,
+        "w": 133,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 157,
+        "y": 42,
+        "w": 133,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.4523463
+      }
+    }
+  },
+  "animations": {
+    "leader": [
+      "foundry-beams/lightning/leader-1",
+      "foundry-beams/lightning/leader-2",
+      "foundry-beams/lightning/leader-3",
+      "foundry-beams/lightning/leader-4"
+    ],
+    "fork": [
+      "foundry-beams/lightning/fork-1",
+      "foundry-beams/lightning/fork-2",
+      "foundry-beams/lightning/fork-3",
+      "foundry-beams/lightning/fork-4"
+    ],
+    "spark": [
+      "foundry-beams/lightning/spark-1",
+      "foundry-beams/lightning/spark-2",
+      "foundry-beams/lightning/spark-3",
+      "foundry-beams/lightning/spark-4"
+    ],
+    "contact": [
+      "foundry-beams/lightning/contact-1",
+      "foundry-beams/lightning/contact-2",
+      "foundry-beams/lightning/contact-3",
+      "foundry-beams/lightning/contact-4"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams",
+    "version": "0.8.21",
+    "image": "lightning-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 768
+    },
+    "scale": "1"
+  }
+}

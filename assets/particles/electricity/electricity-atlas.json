@@ -1,0 +1,425 @@
+{
+  "frames": {
+    "foundry-beams/electricity/current-1": {
+      "frame": {
+        "x": 609,
+        "y": 212,
+        "w": 261,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 167,
+        "w": 261,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5278389,
+        "y": 0.6300548
+      }
+    },
+    "foundry-beams/electricity/current-2": {
+      "frame": {
+        "x": 360,
+        "y": 106,
+        "w": 265,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 155,
+        "w": 265,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5164064,
+        "y": 0.6242373
+      }
+    },
+    "foundry-beams/electricity/current-3": {
+      "frame": {
+        "x": 578,
+        "y": 280,
+        "w": 262,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 163,
+        "w": 262,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4895664,
+        "y": 0.6356718
+      }
+    },
+    "foundry-beams/electricity/current-4": {
+      "frame": {
+        "x": 343,
+        "y": 192,
+        "w": 262,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 151,
+        "w": 262,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4589373,
+        "y": 0.6237618
+      }
+    },
+    "foundry-beams/electricity/charge-1": {
+      "frame": {
+        "x": 343,
+        "y": 280,
+        "w": 231,
+        "h": 95
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 130,
+        "w": 231,
+        "h": 95
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5614096,
+        "y": 0.5590221
+      }
+    },
+    "foundry-beams/electricity/charge-2": {
+      "frame": {
+        "x": 171,
+        "y": 408,
+        "w": 224,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 125,
+        "w": 224,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5233113,
+        "y": 0.5621225
+      }
+    },
+    "foundry-beams/electricity/charge-3": {
+      "frame": {
+        "x": 360,
+        "y": 2,
+        "w": 213,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 46,
+        "y": 120,
+        "w": 213,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4978039,
+        "y": 0.5510541
+      }
+    },
+    "foundry-beams/electricity/charge-4": {
+      "frame": {
+        "x": 399,
+        "y": 379,
+        "w": 210,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 125,
+        "w": 210,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4877095,
+        "y": 0.5529175
+      }
+    },
+    "foundry-beams/electricity/spark-1": {
+      "frame": {
+        "x": 844,
+        "y": 280,
+        "w": 150,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 103,
+        "y": 112,
+        "w": 150,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5880297,
+        "y": 0.4987103
+      }
+    },
+    "foundry-beams/electricity/spark-2": {
+      "frame": {
+        "x": 2,
+        "y": 419,
+        "w": 141,
+        "h": 91
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 95,
+        "y": 103,
+        "w": 141,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5512013,
+        "y": 0.4806967
+      }
+    },
+    "foundry-beams/electricity/spark-3": {
+      "frame": {
+        "x": 844,
+        "y": 104,
+        "w": 163,
+        "h": 104
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 93,
+        "w": 163,
+        "h": 104
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4845962,
+        "y": 0.4884602
+      }
+    },
+    "foundry-beams/electricity/spark-4": {
+      "frame": {
+        "x": 844,
+        "y": 2,
+        "w": 177,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 96,
+        "w": 177,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.481349,
+        "y": 0.4774993
+      }
+    },
+    "foundry-beams/electricity/source-1": {
+      "frame": {
+        "x": 2,
+        "y": 203,
+        "w": 165,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 89,
+        "y": 26,
+        "w": 165,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5611324,
+        "y": 0.4175958
+      }
+    },
+    "foundry-beams/electricity/source-2": {
+      "frame": {
+        "x": 171,
+        "y": 203,
+        "w": 168,
+        "h": 201
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 21,
+        "w": 168,
+        "h": 201
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5165882,
+        "y": 0.4134575
+      }
+    },
+    "foundry-beams/electricity/source-3": {
+      "frame": {
+        "x": 191,
+        "y": 2,
+        "w": 165,
+        "h": 186
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 38,
+        "w": 165,
+        "h": 186
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4866921,
+        "y": 0.4131272
+      }
+    },
+    "foundry-beams/electricity/source-4": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 185,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 26,
+        "w": 185,
+        "h": 197
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4892595,
+        "y": 0.4095191
+      }
+    }
+  },
+  "animations": {
+    "current": [
+      "foundry-beams/electricity/current-1",
+      "foundry-beams/electricity/current-2",
+      "foundry-beams/electricity/current-3",
+      "foundry-beams/electricity/current-4"
+    ],
+    "charge": [
+      "foundry-beams/electricity/charge-1",
+      "foundry-beams/electricity/charge-2",
+      "foundry-beams/electricity/charge-3",
+      "foundry-beams/electricity/charge-4"
+    ],
+    "spark": [
+      "foundry-beams/electricity/spark-1",
+      "foundry-beams/electricity/spark-2",
+      "foundry-beams/electricity/spark-3",
+      "foundry-beams/electricity/spark-4"
+    ],
+    "source": [
+      "foundry-beams/electricity/source-1",
+      "foundry-beams/electricity/source-2",
+      "foundry-beams/electricity/source-3",
+      "foundry-beams/electricity/source-4"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams",
+    "version": "0.8.21",
+    "image": "electricity-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 512
+    },
+    "scale": "1"
+  }
+}

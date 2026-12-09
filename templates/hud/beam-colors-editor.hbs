@@ -1,35 +1,32 @@
-<div class="fb-colors-editor">
-    <div class="fb-colors-toolbar">
-        <button type="button" data-action="add">
-            <i class="fas fa-plus"></i> Add
+<section class="fb-colors-editor">
+  <p class="notes">Configure the color positions used by the beam HUD color dial.</p>
+
+  <div class="fb-colors-editor__rows">
+    {{#each colors}}
+      <div class="fb-color-row" data-index="{{index}}">
+        <label>Color {{index}}</label>
+        {{#if @root.hasColorPicker}}
+          <color-picker data-index="{{index}}" value="{{value}}"></color-picker>
+        {{else}}
+          <input type="color" data-index="{{index}}" value="{{value}}" />
+        {{/if}}
+        <span data-role="hex">{{value}}</span>
+        <button type="button" data-action="delete" data-index="{{index}}">
+          <i class="fas fa-trash"></i>
         </button>
+      </div>
+    {{/each}}
+  </div>
 
-        <div class="fb-colors-count">
-            Colors: <b>{{count}}</b>
-        </div>
-    </div>
-
-    <div class="fb-colors-list">
-        {{#each colors}}
-        <div class="fb-color-row" data-index="{{index}}">
-            {{!-- Foundry HTMLColorPickerElement (custom element tagName "color-picker") --}}
-            <color-picker data-index="{{index}}" value="{{value}}"></color-picker>
-
-            <span class="fb-color-hex" data-role="hex">{{value}}</span>
-
-            <button type="button" class="fb-danger" data-action="delete" data-index="{{index}}" title="Delete">
-                <i class="fas fa-trash"></i>
-            </button>
-        </div>
-        {{/each}}
-    </div>
-
-    <footer class="fb-colors-footer">
-        <button type="button" data-action="save">
-            <i class="fas fa-save"></i> Save
-        </button>
-        <button type="button" data-action="cancel">
-            Cancel
-        </button>
-    </footer>
-</div>
+  <footer class="fb-colors-editor__footer">
+    <button type="button" data-action="add">
+      <i class="fas fa-plus"></i> Add color
+    </button>
+    <button type="button" data-action="save">
+      <i class="fas fa-save"></i> Save
+    </button>
+    <button type="button" data-action="cancel">
+      <i class="fas fa-times"></i> Cancel
+    </button>
+  </footer>
+</section>

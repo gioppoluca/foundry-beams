@@ -1,0 +1,425 @@
+{
+  "frames": {
+    "foundry-beams/acid/stream-00": {
+      "frame": {
+        "x": 217,
+        "y": 404,
+        "w": 269,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 162,
+        "w": 269,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.61194358,
+        "y": 0.62388157
+      }
+    },
+    "foundry-beams/acid/stream-01": {
+      "frame": {
+        "x": 692,
+        "y": 81,
+        "w": 272,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 161,
+        "w": 272,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.60331612,
+        "y": 0.62451217
+      }
+    },
+    "foundry-beams/acid/stream-02": {
+      "frame": {
+        "x": 692,
+        "y": 2,
+        "w": 276,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 160,
+        "w": 276,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.55400068,
+        "y": 0.62179394
+      }
+    },
+    "foundry-beams/acid/stream-03": {
+      "frame": {
+        "x": 210,
+        "y": 658,
+        "w": 282,
+        "h": 81
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 160,
+        "w": 282,
+        "h": 81
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.54998615,
+        "y": 0.63256835
+      }
+    },
+    "foundry-beams/acid/vapor-00": {
+      "frame": {
+        "x": 249,
+        "y": 147,
+        "w": 274,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28,
+        "y": 153,
+        "w": 274,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5859541,
+        "y": 0.6497255
+      }
+    },
+    "foundry-beams/acid/vapor-01": {
+      "frame": {
+        "x": 249,
+        "y": 2,
+        "w": 286,
+        "h": 141
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 128,
+        "w": 286,
+        "h": 141
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.59461127,
+        "y": 0.65862101
+      }
+    },
+    "foundry-beams/acid/vapor-02": {
+      "frame": {
+        "x": 210,
+        "y": 496,
+        "w": 276,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 109,
+        "w": 276,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.57365697,
+        "y": 0.63305249
+      }
+    },
+    "foundry-beams/acid/vapor-03": {
+      "frame": {
+        "x": 217,
+        "y": 252,
+        "w": 284,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 117,
+        "w": 284,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.54294664,
+        "y": 0.63687888
+      }
+    },
+    "foundry-beams/acid/droplet-00": {
+      "frame": {
+        "x": 771,
+        "y": 160,
+        "w": 236,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 51,
+        "y": 136,
+        "w": 236,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.68417911,
+        "y": 0.53618412
+      }
+    },
+    "foundry-beams/acid/droplet-01": {
+      "frame": {
+        "x": 527,
+        "y": 160,
+        "w": 240,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 46,
+        "y": 136,
+        "w": 240,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.66539554,
+        "y": 0.53582935
+      }
+    },
+    "foundry-beams/acid/droplet-02": {
+      "frame": {
+        "x": 505,
+        "y": 249,
+        "w": 232,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 136,
+        "w": 232,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.63888545,
+        "y": 0.53995702
+      }
+    },
+    "foundry-beams/acid/droplet-03": {
+      "frame": {
+        "x": 505,
+        "y": 324,
+        "w": 229,
+        "h": 69
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 41,
+        "y": 139,
+        "w": 229,
+        "h": 69
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.62406674,
+        "y": 0.54298318
+      }
+    },
+    "foundry-beams/acid/reaction-00": {
+      "frame": {
+        "x": 490,
+        "y": 404,
+        "w": 198,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 77,
+        "y": 56,
+        "w": 198,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.56420134,
+        "y": 0.71452229
+      }
+    },
+    "foundry-beams/acid/reaction-01": {
+      "frame": {
+        "x": 2,
+        "y": 496,
+        "w": 204,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 15,
+        "w": 204,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.57535919,
+        "y": 0.72751592
+      }
+    },
+    "foundry-beams/acid/reaction-02": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 243,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 9,
+        "w": 243,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.51322213,
+        "y": 0.74942675
+      }
+    },
+    "foundry-beams/acid/reaction-03": {
+      "frame": {
+        "x": 2,
+        "y": 252,
+        "w": 211,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 12,
+        "w": 211,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.51854203,
+        "y": 0.74140127
+      }
+    }
+  },
+  "animations": {
+    "stream": [
+      "foundry-beams/acid/stream-00",
+      "foundry-beams/acid/stream-01",
+      "foundry-beams/acid/stream-02",
+      "foundry-beams/acid/stream-03"
+    ],
+    "vapor": [
+      "foundry-beams/acid/vapor-00",
+      "foundry-beams/acid/vapor-01",
+      "foundry-beams/acid/vapor-02",
+      "foundry-beams/acid/vapor-03"
+    ],
+    "droplet": [
+      "foundry-beams/acid/droplet-00",
+      "foundry-beams/acid/droplet-01",
+      "foundry-beams/acid/droplet-02",
+      "foundry-beams/acid/droplet-03"
+    ],
+    "reaction": [
+      "foundry-beams/acid/reaction-00",
+      "foundry-beams/acid/reaction-01",
+      "foundry-beams/acid/reaction-02",
+      "foundry-beams/acid/reaction-03"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams",
+    "version": "0.8.21",
+    "image": "acid-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 768
+    },
+    "scale": "1"
+  }
+}

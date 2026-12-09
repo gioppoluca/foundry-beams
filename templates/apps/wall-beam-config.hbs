@@ -1,0 +1,56 @@
+{{!-- Wall flags select reaction targets. BeamReactions executes them; this view only edits configuration. --}}
+<section class="fb-wall-beam-config">
+  <p class="notes">{{localize "foundry-beams.WallBeamConfig.Hint" wallId=wallId}}</p>
+
+  <div class="form-group">
+    <label>{{localize "foundry-beams.IsMirror"}}</label>
+    <input type="checkbox" name="isMirror" {{checked config.isMirror}}>
+  </div>
+
+  <fieldset class="fb-fields fb-wall-beam-config__group">
+    <legend>{{localize "foundry-beams.WallOptics.Title"}}</legend>
+    <div class="form-group">
+      <label>{{localize "foundry-beams.WallOptics.Enabled"}}</label>
+      <input type="checkbox" name="isDeflector" {{checked config.isDeflector}} {{#unless canDeflect}}disabled{{/unless}}>
+    </div>
+    <div class="form-group">
+      <label>{{localize "foundry-beams.WallOptics.Angle"}}</label>
+      <input type="number" name="deflectionAngle" value="{{config.deflectionAngle}}" min="-180" max="180" step="1" required>
+    </div>
+    <p class="hint">{{localize "foundry-beams.WallOptics.Hint"}}</p>
+  </fieldset>
+
+  <fieldset class="fb-fields fb-wall-beam-config__group">
+    <legend>{{localize "foundry-beams.WallConfigIsReactiveLegend"}}</legend>
+
+    <div class="form-group">
+      <label title="{{localize "foundry-beams.IsReactiveTooltip"}}">{{localize "foundry-beams.IsReactive"}}</label>
+      <input type="checkbox" name="isReactive" {{checked config.isReactive}}>
+    </div>
+
+    <div class="form-group">
+      <label>{{localize "foundry-beams.MacroForReactive"}}</label>
+      <input type="text" name="macro" data-dtype="String" value="{{config.macro}}" placeholder="Macro UUID, Macro name, or Scene.Tile UUID">
+    </div>
+  </fieldset>
+
+  <fieldset class="fb-fields fb-wall-beam-config__group">
+    <legend>{{localize "foundry-beams.WallConfigIsReactiveExitLegend"}}</legend>
+
+    <div class="form-group">
+      <label title="{{localize "foundry-beams.IsReactiveExitTooltip"}}">{{localize "foundry-beams.IsReactive"}}</label>
+      <input type="checkbox" name="isReactiveExit" {{checked config.isReactiveExit}}>
+    </div>
+
+    <div class="form-group">
+      <label>{{localize "foundry-beams.MacroForReactive"}}</label>
+      <input type="text" name="macroExit" data-dtype="String" value="{{config.macroExit}}" placeholder="Macro UUID, Macro name, or Scene.Tile UUID">
+    </div>
+  </fieldset>
+
+  <footer class="fb-wall-beam-config__footer">
+    <button type="button" data-action="saveWallBeamConfig">
+      <i class="fas fa-save"></i> {{localize "foundry-beams.WallBeamConfig.Save"}}
+    </button>
+  </footer>
+</section>

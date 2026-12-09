@@ -1,0 +1,831 @@
+{
+  "frames": {
+    "foundry-beams/skeletal-hands/negative-slender-0-0": {
+      "frame": {
+        "x": 546,
+        "y": 2468,
+        "w": 224,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 67,
+        "w": 224,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/negative-slender-0-1": {
+      "frame": {
+        "x": 267,
+        "y": 2478,
+        "w": 275,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 44,
+        "w": 275,
+        "h": 220
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/negative-slender-0-2": {
+      "frame": {
+        "x": 2,
+        "y": 608,
+        "w": 297,
+        "h": 285
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 297,
+        "h": 285
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/negative-slender-0-3": {
+      "frame": {
+        "x": 274,
+        "y": 2238,
+        "w": 252,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 42,
+        "w": 252,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/negative-gnarled-1-0": {
+      "frame": {
+        "x": 530,
+        "y": 2238,
+        "w": 248,
+        "h": 226
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 43,
+        "w": 248,
+        "h": 226
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/negative-gnarled-1-1": {
+      "frame": {
+        "x": 2,
+        "y": 1730,
+        "w": 299,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 43,
+        "w": 299,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/negative-gnarled-1-2": {
+      "frame": {
+        "x": 313,
+        "y": 2,
+        "w": 310,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 16,
+        "w": 310,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/negative-gnarled-1-3": {
+      "frame": {
+        "x": 2,
+        "y": 2478,
+        "w": 261,
+        "h": 237
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 43,
+        "w": 261,
+        "h": 237
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-slender-2-0": {
+      "frame": {
+        "x": 782,
+        "y": 2467,
+        "w": 233,
+        "h": 188
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 71,
+        "w": 233,
+        "h": 188
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-slender-2-1": {
+      "frame": {
+        "x": 595,
+        "y": 1743,
+        "w": 292,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 45,
+        "w": 292,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-slender-2-2": {
+      "frame": {
+        "x": 613,
+        "y": 613,
+        "w": 298,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 19,
+        "w": 298,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-slender-2-3": {
+      "frame": {
+        "x": 315,
+        "y": 1481,
+        "w": 253,
+        "h": 234
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 47,
+        "w": 253,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-gnarled-3-0": {
+      "frame": {
+        "x": 276,
+        "y": 1995,
+        "w": 276,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 41,
+        "w": 276,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-gnarled-3-1": {
+      "frame": {
+        "x": 580,
+        "y": 1188,
+        "w": 299,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 31,
+        "w": 299,
+        "h": 261
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-gnarled-3-2": {
+      "frame": {
+        "x": 2,
+        "y": 313,
+        "w": 311,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 16,
+        "w": 311,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/positive-gnarled-3-3": {
+      "frame": {
+        "x": 595,
+        "y": 1979,
+        "w": 269,
+        "h": 247
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 29,
+        "w": 269,
+        "h": 247
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 326
+      },
+      "anchor": {
+        "x": 0,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/mark-0-0": {
+      "frame": {
+        "x": 2,
+        "y": 1192,
+        "w": 284,
+        "h": 285
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 16,
+        "w": 284,
+        "h": 285
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/mark-0-1": {
+      "frame": {
+        "x": 317,
+        "y": 605,
+        "w": 292,
+        "h": 293
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 19,
+        "w": 292,
+        "h": 293
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/mark-0-2": {
+      "frame": {
+        "x": 627,
+        "y": 2,
+        "w": 294,
+        "h": 308
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 2,
+        "w": 294,
+        "h": 308
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/mark-0-3": {
+      "frame": {
+        "x": 573,
+        "y": 1453,
+        "w": 265,
+        "h": 286
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 11,
+        "w": 265,
+        "h": 286
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-1-0": {
+      "frame": {
+        "x": 782,
+        "y": 2230,
+        "w": 238,
+        "h": 233
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 40,
+        "y": 41,
+        "w": 238,
+        "h": 233
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-1-1": {
+      "frame": {
+        "x": 613,
+        "y": 899,
+        "w": 289,
+        "h": 285
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 11,
+        "w": 289,
+        "h": 285
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-1-2": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 307,
+        "h": 307
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 2,
+        "w": 307,
+        "h": 307
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-1-3": {
+      "frame": {
+        "x": 295,
+        "y": 902,
+        "w": 281,
+        "h": 292
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 9,
+        "w": 281,
+        "h": 292
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-2-0": {
+      "frame": {
+        "x": 290,
+        "y": 1198,
+        "w": 279,
+        "h": 279
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 16,
+        "w": 279,
+        "h": 279
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-2-1": {
+      "frame": {
+        "x": 317,
+        "y": 306,
+        "w": 302,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 4,
+        "w": 302,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-2-2": {
+      "frame": {
+        "x": 623,
+        "y": 314,
+        "w": 302,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 5,
+        "w": 302,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/haze-2-3": {
+      "frame": {
+        "x": 2,
+        "y": 897,
+        "w": 289,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 5,
+        "w": 289,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 316
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/chips-3-0": {
+      "frame": {
+        "x": 2,
+        "y": 1974,
+        "w": 270,
+        "h": 252
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 39,
+        "w": 270,
+        "h": 252
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/chips-3-1": {
+      "frame": {
+        "x": 2,
+        "y": 1481,
+        "w": 309,
+        "h": 245
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 40,
+        "w": 309,
+        "h": 245
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/chips-3-2": {
+      "frame": {
+        "x": 305,
+        "y": 1743,
+        "w": 286,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 36,
+        "w": 286,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/skeletal-hands/chips-3-3": {
+      "frame": {
+        "x": 2,
+        "y": 2230,
+        "w": 268,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 35,
+        "w": 268,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "animations": {
+    "negative-slender": [
+      "foundry-beams/skeletal-hands/negative-slender-0-0",
+      "foundry-beams/skeletal-hands/negative-slender-0-1",
+      "foundry-beams/skeletal-hands/negative-slender-0-2",
+      "foundry-beams/skeletal-hands/negative-slender-0-3"
+    ],
+    "negative-gnarled": [
+      "foundry-beams/skeletal-hands/negative-gnarled-1-0",
+      "foundry-beams/skeletal-hands/negative-gnarled-1-1",
+      "foundry-beams/skeletal-hands/negative-gnarled-1-2",
+      "foundry-beams/skeletal-hands/negative-gnarled-1-3"
+    ],
+    "positive-slender": [
+      "foundry-beams/skeletal-hands/positive-slender-2-0",
+      "foundry-beams/skeletal-hands/positive-slender-2-1",
+      "foundry-beams/skeletal-hands/positive-slender-2-2",
+      "foundry-beams/skeletal-hands/positive-slender-2-3"
+    ],
+    "positive-gnarled": [
+      "foundry-beams/skeletal-hands/positive-gnarled-3-0",
+      "foundry-beams/skeletal-hands/positive-gnarled-3-1",
+      "foundry-beams/skeletal-hands/positive-gnarled-3-2",
+      "foundry-beams/skeletal-hands/positive-gnarled-3-3"
+    ],
+    "mark": [
+      "foundry-beams/skeletal-hands/mark-0-0",
+      "foundry-beams/skeletal-hands/mark-0-1",
+      "foundry-beams/skeletal-hands/mark-0-2",
+      "foundry-beams/skeletal-hands/mark-0-3"
+    ],
+    "haze": [
+      "foundry-beams/skeletal-hands/haze-1-0",
+      "foundry-beams/skeletal-hands/haze-1-1",
+      "foundry-beams/skeletal-hands/haze-1-2",
+      "foundry-beams/skeletal-hands/haze-1-3",
+      "foundry-beams/skeletal-hands/haze-2-0",
+      "foundry-beams/skeletal-hands/haze-2-1",
+      "foundry-beams/skeletal-hands/haze-2-2",
+      "foundry-beams/skeletal-hands/haze-2-3"
+    ],
+    "chips": [
+      "foundry-beams/skeletal-hands/chips-3-0",
+      "foundry-beams/skeletal-hands/chips-3-1",
+      "foundry-beams/skeletal-hands/chips-3-2",
+      "foundry-beams/skeletal-hands/chips-3-3"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams authoring",
+    "version": "0.8.21",
+    "image": "skeletal-hands-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 2816
+    },
+    "scale": "1"
+  }
+}

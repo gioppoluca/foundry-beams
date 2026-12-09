@@ -1,0 +1,425 @@
+{
+  "frames": {
+    "foundry-beams/electrical-sheet/ribbon-1": {
+      "frame": {
+        "x": 708,
+        "y": 282,
+        "w": 274,
+        "h": 79
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28,
+        "y": 146,
+        "w": 274,
+        "h": 79
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5124631,
+        "y": 0.593098
+      }
+    },
+    "foundry-beams/electrical-sheet/ribbon-2": {
+      "frame": {
+        "x": 708,
+        "y": 199,
+        "w": 276,
+        "h": 79
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 144,
+        "w": 276,
+        "h": 79
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4914655,
+        "y": 0.5845763
+      }
+    },
+    "foundry-beams/electrical-sheet/ribbon-3": {
+      "frame": {
+        "x": 693,
+        "y": 104,
+        "w": 273,
+        "h": 91
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 132,
+        "w": 273,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5002086,
+        "y": 0.5754046
+      }
+    },
+    "foundry-beams/electrical-sheet/ribbon-4": {
+      "frame": {
+        "x": 639,
+        "y": 365,
+        "w": 267,
+        "h": 81
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 147,
+        "w": 267,
+        "h": 81
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4829364,
+        "y": 0.594026
+      }
+    },
+    "foundry-beams/electrical-sheet/fold-1": {
+      "frame": {
+        "x": 693,
+        "y": 2,
+        "w": 266,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30,
+        "y": 133,
+        "w": 266,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5278566,
+        "y": 0.5720639
+      }
+    },
+    "foundry-beams/electrical-sheet/fold-2": {
+      "frame": {
+        "x": 455,
+        "y": 199,
+        "w": 249,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 135,
+        "w": 249,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5171244,
+        "y": 0.584776
+      }
+    },
+    "foundry-beams/electrical-sheet/fold-3": {
+      "frame": {
+        "x": 200,
+        "y": 646,
+        "w": 248,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 120,
+        "w": 248,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.483142,
+        "y": 0.5703628
+      }
+    },
+    "foundry-beams/electrical-sheet/fold-4": {
+      "frame": {
+        "x": 401,
+        "y": 500,
+        "w": 262,
+        "h": 104
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 128,
+        "w": 262,
+        "h": 104
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5003147,
+        "y": 0.5831188
+      }
+    },
+    "foundry-beams/electrical-sheet/edge-1": {
+      "frame": {
+        "x": 452,
+        "y": 608,
+        "w": 237,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 37,
+        "y": 112,
+        "w": 237,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4979427,
+        "y": 0.597453
+      }
+    },
+    "foundry-beams/electrical-sheet/edge-2": {
+      "frame": {
+        "x": 203,
+        "y": 230,
+        "w": 248,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 83,
+        "w": 248,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.508238,
+        "y": 0.5978071
+      }
+    },
+    "foundry-beams/electrical-sheet/edge-3": {
+      "frame": {
+        "x": 217,
+        "y": 2,
+        "w": 238,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 84,
+        "w": 238,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5041989,
+        "y": 0.574207
+      }
+    },
+    "foundry-beams/electrical-sheet/edge-4": {
+      "frame": {
+        "x": 401,
+        "y": 376,
+        "w": 234,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 106,
+        "w": 234,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.4864334,
+        "y": 0.5959171
+      }
+    },
+    "foundry-beams/electrical-sheet/source-1": {
+      "frame": {
+        "x": 2,
+        "y": 230,
+        "w": 197,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 40,
+        "w": 197,
+        "h": 209
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5039912,
+        "y": 0.4623786
+      }
+    },
+    "foundry-beams/electrical-sheet/source-2": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 211,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 38,
+        "w": 211,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.4959209,
+        "y": 0.4754924
+      }
+    },
+    "foundry-beams/electrical-sheet/source-3": {
+      "frame": {
+        "x": 200,
+        "y": 443,
+        "w": 197,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 52,
+        "w": 197,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5044543,
+        "y": 0.4718209
+      }
+    },
+    "foundry-beams/electrical-sheet/source-4": {
+      "frame": {
+        "x": 2,
+        "y": 443,
+        "w": 194,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 59,
+        "y": 42,
+        "w": 194,
+        "h": 209
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5055557,
+        "y": 0.471124
+      }
+    }
+  },
+  "animations": {
+    "ribbon": [
+      "foundry-beams/electrical-sheet/ribbon-1",
+      "foundry-beams/electrical-sheet/ribbon-2",
+      "foundry-beams/electrical-sheet/ribbon-3",
+      "foundry-beams/electrical-sheet/ribbon-4"
+    ],
+    "fold": [
+      "foundry-beams/electrical-sheet/fold-1",
+      "foundry-beams/electrical-sheet/fold-2",
+      "foundry-beams/electrical-sheet/fold-3",
+      "foundry-beams/electrical-sheet/fold-4"
+    ],
+    "edge": [
+      "foundry-beams/electrical-sheet/edge-1",
+      "foundry-beams/electrical-sheet/edge-2",
+      "foundry-beams/electrical-sheet/edge-3",
+      "foundry-beams/electrical-sheet/edge-4"
+    ],
+    "source": [
+      "foundry-beams/electrical-sheet/source-1",
+      "foundry-beams/electrical-sheet/source-2",
+      "foundry-beams/electrical-sheet/source-3",
+      "foundry-beams/electrical-sheet/source-4"
+    ]
+  },
+  "meta": {
+    "app": "Foundry Beams",
+    "version": "0.8.21",
+    "image": "electrical-sheet-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 768
+    },
+    "scale": "1"
+  }
+}

@@ -1,0 +1,348 @@
+<section class="fb-token-beam-config">
+  <header class="fb-token-beam-config__header">
+    <div>
+      <h3>{{localize "foundry-beams.TokenBeamConfig.Heading" token=tokenName}}</h3>
+      <p class="notes">{{localize "foundry-beams.TokenBeamConfig.Hint"}}</p>
+    </div>
+    <button type="button" data-action="addBeam">
+      <i class="fas fa-plus"></i> {{localize "foundry-beams.TokenBeamConfig.AddBeam"}}
+    </button>
+  </header>
+
+    {{!-- Panels stay in the form so switching tabs never discards unsaved inputs. --}}
+    <nav class="tabs fb-beam-config-tabs" data-group="beams" data-beam-tabs role="tablist"
+         aria-label="{{localize 'foundry-beams.TokenBeamConfig.BeamTabs'}}">
+      {{#each beams}}
+        <button type="button" id="{{tabButtonId}}" class="item {{#if selected}}active{{/if}}"
+                data-action="tab" data-group="beams" data-tab="{{id}}" role="tab"
+                aria-controls="{{tabPanelId}}" aria-selected="{{#if selected}}true{{else}}false{{/if}}"
+                tabindex="{{#if selected}}0{{else}}-1{{/if}}" title="{{label}}">{{label}}</button>
+      {{/each}}
+      <button type="button" id="{{receiver.tabButtonId}}" class="item {{#if receiver.selected}}active{{/if}}"
+              data-action="tab" data-group="beams" data-tab="receiver" role="tab"
+              aria-controls="{{receiver.tabPanelId}}" aria-selected="{{#if receiver.selected}}true{{else}}false{{/if}}"
+              tabindex="{{#if receiver.selected}}0{{else}}-1{{/if}}">{{localize "foundry-beams.TokenReceiver.Tab"}}</button>
+      <button type="button" id="{{automation.tabButtonId}}" class="item {{#if automation.selected}}active{{/if}}"
+              data-action="tab" data-group="beams" data-tab="automation" role="tab"
+              aria-controls="{{automation.tabPanelId}}" aria-selected="{{#if automation.selected}}true{{else}}false{{/if}}"
+              tabindex="{{#if automation.selected}}0{{else}}-1{{/if}}">{{localize "foundry-beams.Automation.Tab"}}</button>
+    </nav>
+
+    <div class="fb-token-beam-config__list">
+      {{#each beams}}
+        <fieldset id="{{tabPanelId}}" class="tab fb-beam-config-row {{#if selected}}active{{/if}}"
+                  data-beam-id="{{id}}" data-group="beams" data-tab="{{id}}"
+                  role="tabpanel" aria-labelledby="{{tabButtonId}}">
+          <legend>{{label}}</legend>
+
+          <div class="form-group">
+            <label>Enabled</label>
+            <input type="checkbox" name="enabled" {{#if enabled}}checked{{/if}} />
+          </div>
+
+          <div class="form-group">
+            <label>Activated</label>
+            <input type="checkbox" name="active" {{#if active}}checked{{/if}} />
+            <p class="hint">A beam emits only when both Enabled and Activated are checked. Switching either off preserves its configuration and Region behaviors.</p>
+          </div>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.BeamStyle"}}</label>
+            <select name="beamStyle">
+              {{#each styleOptions}}
+                <option value="{{type}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+              {{/each}}
+            </select>
+          </div>
+
+          {{#if developmentMode}}
+          <div class="form-group" data-particle-backend {{#unless usesParticleBackend}}hidden{{/unless}}>
+            <label>{{localize "foundry-beams.ParticleBackend.Label"}}</label>
+            <select name="particleBackend" {{#unless usesParticleBackend}}disabled{{/unless}}>
+              {{#each particleBackendOptions}}
+                <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+              {{/each}}
+            </select>
+            <p class="hint">{{localize "foundry-beams.ParticleBackend.Hint"}}</p>
+          </div>
+
+          {{/if}}
+
+          {{#each styleControlSets}}
+            <fieldset data-style-controls="{{type}}" {{#unless selected}}hidden{{/unless}}>
+              <legend>{{localize label}}</legend>
+              {{#each controls}}
+                <div class="form-group">
+                  <label>{{localize label}}</label>
+                  <input type="checkbox" name="{{path}}" data-style-toggle="{{path}}" {{#if checked}}checked{{/if}} {{#unless ../selected}}disabled{{/unless}} />
+                </div>
+              {{/each}}
+              {{#each colors}}
+                <div class="form-group">
+                  <label>{{localize label}}</label>
+                  <input type="color" name="{{path}}" data-style-color="{{path}}" value="{{value}}" {{#unless ../selected}}disabled{{/unless}} />
+                  <p class="hint">{{localize hint}}</p>
+                </div>
+              {{/each}}
+              {{#each numbers}}
+                <div class="form-group">
+                  <label>{{localize label}}</label>
+                  <input type="number" name="{{path}}" data-style-number="{{path}}" value="{{value}}" aria-label="{{localize label}}"
+                         min="{{min}}" max="{{max}}" step="{{step}}" required {{#unless ../selected}}disabled{{/unless}} />
+                  <p class="hint">{{localize hint}}</p>
+                </div>
+              {{/each}}
+            </fieldset>
+          {{/each}}
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.BeamColor"}}</label>
+            <input type="color" name="colorHex" value="{{colorHex}}" />
+          </div>
+
+          <fieldset class="fb-beam-config-row__detail-color" data-detail-color {{#unless supportsDetailColor}}hidden{{/unless}}>
+            <legend>{{localize "foundry-beams.ParticleDetailColor.Title"}}</legend>
+            <div class="form-group">
+              <label>{{localize "foundry-beams.ParticleDetailColor.Separate"}}</label>
+              <input type="checkbox" name="useDetailColor" {{#if useDetailColor}}checked{{/if}} {{#unless supportsDetailColor}}disabled{{/unless}} />
+            </div>
+            <div class="form-group">
+              <label>{{localize "foundry-beams.ParticleDetailColor.Color"}}</label>
+              <input type="color" name="detailColorHex" value="{{detailColorHex}}" {{#if supportsDetailColor}}{{#unless useDetailColor}}disabled{{/unless}}{{else}}disabled{{/if}} />
+            </div>
+            <p class="hint">{{localize "foundry-beams.ParticleDetailColor.Hint"}}</p>
+          </fieldset>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.BeamWidthPx"}}</label>
+            <input type="number" name="width" value="{{width}}" min="1" step="1" />
+          </div>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.BeamOffsetPx"}}</label>
+            <input type="number" name="beamOffset" value="{{beamOffset}}" min="0" step="1" />
+          </div>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenBeamConfig.AngleOffset"}}</label>
+            <input type="number" name="angleOffset" value="{{angleOffset}}" step="1" />
+          </div>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenBeamConfig.MaxDistance"}}</label>
+            <input type="number" name="maxDistance" value="{{maxDistance}}" min="1" step="1" />
+          </div>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenBeamConfig.MaxBounces"}}</label>
+            <input type="number" name="maxBounces" value="{{maxBounces}}" min="0" step="1" />
+          </div>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenBeamConfig.HasRegion"}}</label>
+            <input type="checkbox" name="hasRegion" {{#if hasRegion}}checked{{/if}} />
+          </div>
+
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenBeamConfig.RegionBehaviors"}}</label>
+            <button type="button" data-action="configureRegion">
+              <i class="fas fa-draw-polygon"></i> {{localize "foundry-beams.TokenBeamConfig.ConfigureRegion"}}
+            </button>
+          </div>
+
+          <fieldset class="fb-beam-config-row__audio">
+            <legend>{{localize "foundry-beams.BeamAudio.Title"}}</legend>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.BeamAudio.Enabled"}}</label>
+              <input type="checkbox" name="beamAudioEnabled" {{#if audioEnabled}}checked{{/if}} />
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.BeamAudio.Path"}}</label>
+              <file-picker type="audio" name="beamAudioPath" value="{{audioPath}}"></file-picker>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.BeamAudio.Volume"}}</label>
+              <input type="number" name="beamAudioVolume" value="{{audioVolume}}" min="0" max="1" step="any" />
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.BeamAudio.WidthMultiplier"}}</label>
+              <input type="number" name="beamAudioWidthMultiplier" value="{{audioWidthMultiplier}}" min="0.1" max="100" step="any" />
+            </div>
+
+            <p class="hint">{{localize "foundry-beams.BeamAudio.Hint"}}</p>
+          </fieldset>
+
+          <fieldset class="fb-beam-config-row__hud">
+            <legend>{{localize "foundry-beams.Settings.HudDialTitle"}}</legend>
+
+            <div class="form-group">
+              <label>Player controls</label>
+              <select name="playerControl">
+                {{#each playerControlOptions}}
+                  <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+                {{/each}}
+              </select>
+              <p class="notes">Use All players for an unowned puzzle emitter. Token owners and GM only hide controls from other players. Public controls require a HUD mode and use its palette and rotation steps.</p>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.ControlHudMode"}}</label>
+              <select name="controlHudMode">
+                {{#each hudModeOptions}}
+                  <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+                {{/each}}
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudDialColorImg"}}</label>
+              <file-picker type="image" name="hudDialColorImg" value="{{hudDialColorImg}}"></file-picker>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudDialColorShadowImg"}}</label>
+              <file-picker type="image" name="hudDialColorShadowImg" value="{{hudDialColorShadowImg}}"></file-picker>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudDialRotationImg"}}</label>
+              <file-picker type="image" name="hudDialRotationImg" value="{{hudDialRotationImg}}"></file-picker>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudDialRotationShadowImg"}}</label>
+              <file-picker type="image" name="hudDialRotationShadowImg" value="{{hudDialRotationShadowImg}}"></file-picker>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudUseActivatorButton"}}</label>
+              <input type="checkbox" name="hudUseActivatorButton" {{#if hudUseActivatorButton}}checked{{/if}} />
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudActivatorOffImg"}}</label>
+              <file-picker type="image" name="hudActivatorOffImg" value="{{hudActivatorOffImg}}"></file-picker>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudActivatorOnImg"}}</label>
+              <file-picker type="image" name="hudActivatorOnImg" value="{{hudActivatorOnImg}}"></file-picker>
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.HudRotationSteps"}}</label>
+              <input type="number" name="hudRotationSteps" value="{{hudRotationSteps}}" min="1" max="360" step="1" />
+            </div>
+
+            <div class="form-group">
+              <label>{{localize "foundry-beams.Settings.EditColorsLabel"}}</label>
+              <button type="button" data-action="editHudColors">
+                <i class="fas fa-palette"></i>
+                {{localize "foundry-beams.Settings.EditColors"}}
+              </button>
+              <p class="notes">{{hudColorCount}} {{localize "foundry-beams.Settings.HudDialSteps"}}</p>
+            </div>
+          </fieldset>
+
+          <footer class="fb-beam-config-row__footer">
+            <button type="button" data-action="deleteBeam">
+              <i class="fas fa-trash"></i> {{localize "foundry-beams.TokenBeamConfig.DeleteBeam"}}
+            </button>
+          </footer>
+        </fieldset>
+      {{/each}}
+      {{!-- Receiver controls belong to the Token, not any one outgoing beam. --}}
+      <fieldset id="{{receiver.tabPanelId}}" class="tab fb-beam-config-row {{#if receiver.selected}}active{{/if}}"
+                data-beam-receiver data-group="beams" data-tab="receiver" role="tabpanel"
+                aria-labelledby="{{receiver.tabButtonId}}">
+        <legend>{{localize "foundry-beams.TokenReceiver.Title"}}</legend>
+        <p class="notes fb-token-receiver__hint">{{localize "foundry-beams.TokenReceiver.Hint"}}</p>
+
+        <fieldset class="fb-token-receiver__group">
+          <legend>{{localize "foundry-beams.TokenReceiver.Enter"}}</legend>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenReceiver.Enabled"}}</label>
+            <input type="checkbox" name="receiverEnter" {{checked receiver.isReactive}} />
+          </div>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenReceiver.Target"}}</label>
+            <input type="text" name="receiverEnterTarget" value="{{receiver.macro}}"
+                   placeholder="Macro UUID, Macro name, or Scene.Tile UUID"
+                   {{#if receiver.isReactive}}required{{else}}disabled{{/if}} />
+          </div>
+        </fieldset>
+
+        <fieldset class="fb-token-receiver__group">
+          <legend>{{localize "foundry-beams.TokenReceiver.Exit"}}</legend>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenReceiver.Enabled"}}</label>
+            <input type="checkbox" name="receiverExit" {{checked receiver.isReactiveExit}} />
+          </div>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.TokenReceiver.Target"}}</label>
+            <input type="text" name="receiverExitTarget" value="{{receiver.macroExit}}"
+                   placeholder="Macro UUID, Macro name, or Scene.Tile UUID"
+                   {{#if receiver.isReactiveExit}}required{{else}}disabled{{/if}} />
+          </div>
+        </fieldset>
+      </fieldset>
+      <fieldset id="{{automation.tabPanelId}}" class="tab fb-beam-config-row {{#if automation.selected}}active{{/if}}"
+                data-beam-automation data-group="beams" data-tab="automation" role="tabpanel"
+                aria-labelledby="{{automation.tabButtonId}}">
+        <legend>{{localize "foundry-beams.Automation.Tab"}}</legend>
+        <p class="notes">{{localize "foundry-beams.Automation.Hint"}}</p>
+        <div class="form-group">
+          <label>{{localize "foundry-beams.Automation.Enabled"}}</label>
+          <input type="checkbox" name="automationEnabled" {{checked automation.enabled}}>
+        </div>
+        <div class="form-group">
+          <label>{{localize "foundry-beams.Automation.Action"}}</label>
+          <select name="automationAction" {{#unless automation.enabled}}disabled{{/unless}}>
+            <option value="rotate" {{#if automation.rotate}}selected{{/if}}>{{localize "foundry-beams.Automation.Rotate"}}</option>
+            <option value="target" {{#if automation.targeting}}selected{{/if}}>{{localize "foundry-beams.Automation.Target"}}</option>
+          </select>
+        </div>
+        <fieldset data-automation-options="rotate" {{#unless automation.rotate}}hidden{{/unless}} {{#unless automation.enabled}}disabled{{/unless}}>
+          <legend>{{localize "foundry-beams.Automation.Rotate"}}</legend>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.Automation.Degrees"}}</label>
+            <input type="number" name="automationDegrees" value="{{automation.degrees}}" min="0.1" max="360" step="0.1" required>
+          </div>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.Automation.Direction"}}</label>
+            <select name="automationDirection">
+              {{#each automation.directions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{localize label}}</option>{{/each}}
+            </select>
+          </div>
+          <p class="hint">{{localize "foundry-beams.Automation.RotationHint"}}</p>
+        </fieldset>
+        <fieldset data-automation-options="target" {{#unless automation.targeting}}hidden{{/unless}} {{#unless automation.enabled}}disabled{{/unless}}>
+          <legend>{{localize "foundry-beams.Automation.Target"}}</legend>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.Automation.DispositionLabel"}}</label>
+            <select name="automationDisposition">
+              {{#each automation.dispositions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{localize label}}</option>{{/each}}
+            </select>
+          </div>
+          <div class="form-group">
+            <label>{{localize "foundry-beams.Automation.AimingBeam"}}</label>
+            <select name="automationTargetBeam" required>
+              <option value="">{{localize "foundry-beams.Automation.ChooseBeam"}}</option>
+              {{#each automation.beams}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+            </select>
+          </div>
+          <p class="hint">{{localize "foundry-beams.Automation.TargetHint"}}</p>
+        </fieldset>
+      </fieldset>
+    </div>
+
+  <footer class="fb-token-beam-config__footer">
+    <button type="submit">
+      <i class="fas fa-save"></i> {{localize "foundry-beams.TokenBeamConfig.Save"}}
+    </button>
+  </footer>
+</section>

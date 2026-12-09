@@ -3,11 +3,31 @@
   "title": "Active Beams",
   "description": "Adds customizable beam effects to tokens, including wall interactions and reflections.",
   "version": "#{VERSION}#",
-  "library": "false",
   "compatibility": {
-    "minimum": "12",
-    "verified": "13",
-    "maximum": "13"
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "socket": true,
+  "relationships": {
+    "requires": [
+      {
+        "id": "socketlib",
+        "type": "module",
+        "compatibility": {
+          "minimum": "1.1.4"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "monks-active-tiles",
+        "type": "module",
+        "compatibility": {
+          "minimum": "14.01"
+        }
+      }
+    ]
   },
   "authors": [
     {
@@ -17,32 +37,17 @@
       "flags": {}
     }
   ],
-  "relationships": {
-    "requires": [
-      {
-        "id": "sequencer",
-        "type": "module",
-        "manifest": "https://github.com/fantasycalendar/FoundryVTT-Sequencer/releases/latest/download/module.json"
-      },
-      {
-        "id": "socketlib",
-        "type": "module"
-      }
-    ]
-  },
-  "socket": true,
   "esmodules": [
-    "scripts/module.js"
+    "scripts/main.js"
   ],
   "styles": [
-    "styles/beam.css"
+    "styles/foundry-beams.css"
   ],
   "languages": [
     {
       "lang": "en",
       "name": "English",
-      "path": "lang/en.json",
-      "flags": {}
+      "path": "lang/en.json"
     }
   ],
   "url": "#{URL}#",

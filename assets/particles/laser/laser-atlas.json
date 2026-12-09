@@ -1,0 +1,623 @@
+{
+  "frames": {
+    "foundry-beams/laser/flow-0": {
+      "frame": {
+        "x": 302,
+        "y": 1329,
+        "w": 282,
+        "h": 124
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 117,
+        "w": 282,
+        "h": 124
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.7539936102236422,
+        "y": 0.5750798722044729
+      }
+    },
+    "foundry-beams/laser/flow-1": {
+      "frame": {
+        "x": 2,
+        "y": 812,
+        "w": 314,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 113,
+        "w": 314,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.7261146496815286,
+        "y": 0.5623003194888179
+      }
+    },
+    "foundry-beams/laser/flow-2": {
+      "frame": {
+        "x": 320,
+        "y": 822,
+        "w": 313,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 113,
+        "w": 313,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.7092651757188498,
+        "y": 0.5718849840255591
+      }
+    },
+    "foundry-beams/laser/flow-3": {
+      "frame": {
+        "x": 2,
+        "y": 1329,
+        "w": 296,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 113,
+        "w": 296,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.678343949044586,
+        "y": 0.5654952076677316
+      }
+    },
+    "foundry-beams/laser/flow-4": {
+      "frame": {
+        "x": 2,
+        "y": 1015,
+        "w": 292,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 93,
+        "w": 292,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.7539936102236422,
+        "y": 0.5222929936305732
+      }
+    },
+    "foundry-beams/laser/flow-5": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 314,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 34,
+        "w": 314,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.7388535031847133,
+        "y": 0.5191082802547771
+      }
+    },
+    "foundry-beams/laser/flow-6": {
+      "frame": {
+        "x": 2,
+        "y": 1182,
+        "w": 313,
+        "h": 143
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 94,
+        "w": 313,
+        "h": 143
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.7220447284345048,
+        "y": 0.5254777070063694
+      }
+    },
+    "foundry-beams/laser/flow-7": {
+      "frame": {
+        "x": 298,
+        "y": 1015,
+        "w": 305,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 96,
+        "w": 305,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.7006369426751592,
+        "y": 0.5191082802547771
+      }
+    },
+    "foundry-beams/laser/corona-0": {
+      "frame": {
+        "x": 254,
+        "y": 544,
+        "w": 257,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 23,
+        "w": 257,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5463258785942492,
+        "y": 0.5111821086261981
+      }
+    },
+    "foundry-beams/laser/contact-0": {
+      "frame": {
+        "x": 637,
+        "y": 822,
+        "w": 131,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 171,
+        "y": 23,
+        "w": 131,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5463258785942492,
+        "y": 0.5111821086261981
+      }
+    },
+    "foundry-beams/laser/corona-1": {
+      "frame": {
+        "x": 2,
+        "y": 541,
+        "w": 248,
+        "h": 267
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 44,
+        "y": 8,
+        "w": 248,
+        "h": 267
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.535031847133758,
+        "y": 0.5079872204472844
+      }
+    },
+    "foundry-beams/laser/contact-1": {
+      "frame": {
+        "x": 772,
+        "y": 819,
+        "w": 124,
+        "h": 267
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 168,
+        "y": 8,
+        "w": 124,
+        "h": 267
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.535031847133758,
+        "y": 0.5079872204472844
+      }
+    },
+    "foundry-beams/laser/corona-2": {
+      "frame": {
+        "x": 264,
+        "y": 280,
+        "w": 262,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 15,
+        "w": 262,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5175718849840255,
+        "y": 0.4952076677316294
+      }
+    },
+    "foundry-beams/laser/contact-2": {
+      "frame": {
+        "x": 835,
+        "y": 555,
+        "w": 133,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 162,
+        "y": 15,
+        "w": 133,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5175718849840255,
+        "y": 0.4952076677316294
+      }
+    },
+    "foundry-beams/laser/corona-3": {
+      "frame": {
+        "x": 515,
+        "y": 560,
+        "w": 246,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 19,
+        "w": 246,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5127388535031847,
+        "y": 0.5079872204472844
+      }
+    },
+    "foundry-beams/laser/contact-3": {
+      "frame": {
+        "x": 715,
+        "y": 1090,
+        "w": 123,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 161,
+        "y": 19,
+        "w": 123,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5127388535031847,
+        "y": 0.5079872204472844
+      }
+    },
+    "foundry-beams/laser/corona-4": {
+      "frame": {
+        "x": 585,
+        "y": 2,
+        "w": 252,
+        "h": 273
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 7,
+        "w": 252,
+        "h": 273
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5431309904153354,
+        "y": 0.45222929936305734
+      }
+    },
+    "foundry-beams/laser/contact-4": {
+      "frame": {
+        "x": 900,
+        "y": 819,
+        "w": 121,
+        "h": 273
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 170,
+        "y": 7,
+        "w": 121,
+        "h": 273
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5431309904153354,
+        "y": 0.45222929936305734
+      }
+    },
+    "foundry-beams/laser/corona-5": {
+      "frame": {
+        "x": 2,
+        "y": 266,
+        "w": 258,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 11,
+        "w": 258,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5414012738853503,
+        "y": 0.46178343949044587
+      }
+    },
+    "foundry-beams/laser/contact-5": {
+      "frame": {
+        "x": 841,
+        "y": 2,
+        "w": 130,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 170,
+        "y": 11,
+        "w": 130,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5414012738853503,
+        "y": 0.46178343949044587
+      }
+    },
+    "foundry-beams/laser/corona-6": {
+      "frame": {
+        "x": 320,
+        "y": 2,
+        "w": 261,
+        "h": 274
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 32,
+        "y": 7,
+        "w": 261,
+        "h": 274
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5271565495207667,
+        "y": 0.46178343949044587
+      }
+    },
+    "foundry-beams/laser/contact-6": {
+      "frame": {
+        "x": 841,
+        "y": 277,
+        "w": 128,
+        "h": 274
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 165,
+        "y": 7,
+        "w": 128,
+        "h": 274
+      },
+      "sourceSize": {
+        "w": 313,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5271565495207667,
+        "y": 0.46178343949044587
+      }
+    },
+    "foundry-beams/laser/corona-7": {
+      "frame": {
+        "x": 585,
+        "y": 279,
+        "w": 246,
+        "h": 277
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 9,
+        "w": 246,
+        "h": 277
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5127388535031847,
+        "y": 0.46496815286624205
+      }
+    },
+    "foundry-beams/laser/contact-7": {
+      "frame": {
+        "x": 588,
+        "y": 1157,
+        "w": 123,
+        "h": 277
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 161,
+        "y": 9,
+        "w": 123,
+        "h": 277
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 314
+      },
+      "anchor": {
+        "x": 0.5127388535031847,
+        "y": 0.46496815286624205
+      }
+    }
+  },
+  "animations": {
+    "flow": [
+      "foundry-beams/laser/flow-0",
+      "foundry-beams/laser/flow-1",
+      "foundry-beams/laser/flow-2",
+      "foundry-beams/laser/flow-3",
+      "foundry-beams/laser/flow-4",
+      "foundry-beams/laser/flow-5",
+      "foundry-beams/laser/flow-6",
+      "foundry-beams/laser/flow-7"
+    ],
+    "corona": [
+      "foundry-beams/laser/corona-0",
+      "foundry-beams/laser/corona-1",
+      "foundry-beams/laser/corona-2",
+      "foundry-beams/laser/corona-3",
+      "foundry-beams/laser/corona-4",
+      "foundry-beams/laser/corona-5",
+      "foundry-beams/laser/corona-6",
+      "foundry-beams/laser/corona-7"
+    ],
+    "contact": [
+      "foundry-beams/laser/contact-0",
+      "foundry-beams/laser/contact-1",
+      "foundry-beams/laser/contact-2",
+      "foundry-beams/laser/contact-3",
+      "foundry-beams/laser/contact-4",
+      "foundry-beams/laser/contact-5",
+      "foundry-beams/laser/contact-6",
+      "foundry-beams/laser/contact-7"
+    ]
+  },
+  "meta": {
+    "image": "laser-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1536
+    },
+    "scale": "1",
+    "description": "Original generated laser filaments and coronas; contact frames reuse only the outward half of each corona. Anchors follow the bright core.",
+    "version": "0.8.21"
+  }
+}

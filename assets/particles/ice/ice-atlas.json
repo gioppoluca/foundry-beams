@@ -1,0 +1,422 @@
+{
+  "frames": {
+    "foundry-beams/ice/filament-0": {
+      "frame": {
+        "x": 670,
+        "y": 247,
+        "w": 279,
+        "h": 49
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 161,
+        "w": 279,
+        "h": 49
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5931448351251827
+      }
+    },
+    "foundry-beams/ice/filament-1": {
+      "frame": {
+        "x": 580,
+        "y": 300,
+        "w": 264,
+        "h": 51
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 161,
+        "w": 264,
+        "h": 51
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5934745776093431
+      }
+    },
+    "foundry-beams/ice/filament-2": {
+      "frame": {
+        "x": 670,
+        "y": 183,
+        "w": 265,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 157,
+        "w": 265,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5933950498320434
+      }
+    },
+    "foundry-beams/ice/filament-3": {
+      "frame": {
+        "x": 670,
+        "y": 114,
+        "w": 271,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 156,
+        "w": 271,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5951513457530228
+      }
+    },
+    "foundry-beams/ice/wisp-0": {
+      "frame": {
+        "x": 670,
+        "y": 2,
+        "w": 293,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 134,
+        "w": 293,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5997038403028956
+      }
+    },
+    "foundry-beams/ice/wisp-1": {
+      "frame": {
+        "x": 484,
+        "y": 634,
+        "w": 281,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 131,
+        "w": 281,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.612290615823751
+      }
+    },
+    "foundry-beams/ice/wisp-2": {
+      "frame": {
+        "x": 200,
+        "y": 634,
+        "w": 280,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 126,
+        "w": 280,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.6072997070833495
+      }
+    },
+    "foundry-beams/ice/wisp-3": {
+      "frame": {
+        "x": 200,
+        "y": 460,
+        "w": 286,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 110,
+        "w": 286,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.59697703697822
+      }
+    },
+    "foundry-beams/ice/crystals-0": {
+      "frame": {
+        "x": 2,
+        "y": 460,
+        "w": 194,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79,
+        "y": 55,
+        "w": 194,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/ice/crystals-1": {
+      "frame": {
+        "x": 2,
+        "y": 233,
+        "w": 196,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 52,
+        "w": 196,
+        "h": 223
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/ice/crystals-2": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 206,
+        "h": 227
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49,
+        "y": 53,
+        "w": 206,
+        "h": 227
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/ice/crystals-3": {
+      "frame": {
+        "x": 202,
+        "y": 233,
+        "w": 186,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 56,
+        "w": 186,
+        "h": 223
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 311
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/ice/crystals-4": {
+      "frame": {
+        "x": 212,
+        "y": 2,
+        "w": 194,
+        "h": 206
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 53,
+        "w": 194,
+        "h": 206
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/ice/crystals-5": {
+      "frame": {
+        "x": 392,
+        "y": 212,
+        "w": 184,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 54,
+        "w": 184,
+        "h": 209
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/ice/crystals-6": {
+      "frame": {
+        "x": 490,
+        "y": 425,
+        "w": 176,
+        "h": 205
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 55,
+        "w": 176,
+        "h": 205
+      },
+      "sourceSize": {
+        "w": 315,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "foundry-beams/ice/crystals-7": {
+      "frame": {
+        "x": 410,
+        "y": 2,
+        "w": 179,
+        "h": 202
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 60,
+        "w": 179,
+        "h": 202
+      },
+      "sourceSize": {
+        "w": 316,
+        "h": 312
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "animations": {
+    "filament": [
+      "foundry-beams/ice/filament-0",
+      "foundry-beams/ice/filament-1",
+      "foundry-beams/ice/filament-2",
+      "foundry-beams/ice/filament-3"
+    ],
+    "wisp": [
+      "foundry-beams/ice/wisp-0",
+      "foundry-beams/ice/wisp-1",
+      "foundry-beams/ice/wisp-2",
+      "foundry-beams/ice/wisp-3"
+    ],
+    "crystals": [
+      "foundry-beams/ice/crystals-0",
+      "foundry-beams/ice/crystals-1",
+      "foundry-beams/ice/crystals-2",
+      "foundry-beams/ice/crystals-3",
+      "foundry-beams/ice/crystals-4",
+      "foundry-beams/ice/crystals-5",
+      "foundry-beams/ice/crystals-6",
+      "foundry-beams/ice/crystals-7"
+    ]
+  },
+  "meta": {
+    "image": "ice-atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 768
+    },
+    "scale": "1",
+    "version": "0.8.21"
+  }
+}

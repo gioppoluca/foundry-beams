@@ -1,0 +1,520 @@
+/* Token configuration, player controls and beam HUD presentation. */
+
+/* A bounded flex chain keeps the window actions outside the scrolling fields. */
+.fb-token-beam-config-app {
+  max-height: calc(100dvh - 2rem);
+  max-width: calc(100vw - 2rem);
+}
+
+.fb-token-beam-config-app .window-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+  container-type: inline-size;
+}
+
+.fb-token-beam-config {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0.75rem;
+  gap: 0.75rem;
+}
+
+.fb-token-beam-config__header,
+.fb-token-beam-config__footer,
+.fb-beam-config-row__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.fb-token-beam-config__header,
+.fb-token-beam-config__footer {
+  flex: 0 0 auto;
+}
+
+.fb-token-beam-config__header > div {
+  min-width: 0;
+}
+
+.fb-token-beam-config__header button,
+.fb-token-beam-config__footer button {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.fb-token-beam-config__footer {
+  justify-content: flex-end;
+  border-top: 1px solid var(--color-border-light-primary, #777);
+  padding-top: 0.75rem;
+}
+
+.fb-token-beam-config__header h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Native beam tabs scroll horizontally when an emitter has many definitions. */
+.fb-token-beam-config-app .fb-beam-config-tabs {
+  flex: 0 0 auto;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: flex-start;
+  gap: 0.35rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.35rem;
+}
+
+.fb-token-beam-config-app .fb-beam-config-tabs > button {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: 12rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fb-token-beam-config-app .fb-beam-config-tabs > button.active {
+  border-color: var(--color-border-highlight, #ff6400);
+  box-shadow: inset 0 -2px var(--color-border-highlight, #ff6400);
+}
+
+.fb-token-beam-config__list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  padding-right: 0.35rem;
+}
+
+/* The receiver is one Token-level tab, including on Tokens with no emitted beam. */
+.fb-token-receiver__hint,
+.fb-token-receiver__group {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.fb-token-receiver__hint {
+  margin: 0;
+}
+
+.fb-token-receiver__group {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.fb-beam-config-row,
+.fb-beam-config-row__audio,
+.fb-beam-config-row__hud,
+.fb-beam-config-row__detail-color,
+.fb-beam-config-row > [data-style-controls] {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1rem;
+}
+
+/* Override core tab display rules while keeping inactive inputs available to save. */
+.fb-token-beam-config-app .fb-beam-config-row.tab.active {
+  display: grid;
+}
+
+.fb-token-beam-config-app .fb-beam-config-row.tab:not(.active) {
+  display: none;
+}
+
+.fb-beam-config-row legend,
+.fb-beam-config-row__audio,
+.fb-beam-config-row__hud,
+.fb-beam-config-row__detail-color,
+.fb-beam-config-row > [data-style-controls],
+.fb-beam-config-row__footer {
+  grid-column: 1 / -1;
+}
+
+.fb-beam-config-row__audio > p,
+.fb-beam-config-row__detail-color > p {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.fb-beam-config-row .form-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  min-width: 0;
+  margin: 0;
+  gap: 0.3rem;
+}
+
+.fb-beam-config-row .form-group:has(> input[type="checkbox"]) {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.fb-beam-config-row .form-group > p {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.fb-beam-config-row input:not([type="checkbox"]),
+.fb-beam-config-row select,
+.fb-beam-config-row file-picker {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Respond to the resized window, not only to the browser viewport. */
+@container (max-width: 520px) {
+  .fb-beam-config-row,
+  .fb-beam-config-row__audio,
+  .fb-beam-config-row__hud,
+  .fb-beam-config-row__detail-color,
+  .fb-beam-config-row > [data-style-controls] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fb-token-beam-config__header {
+    flex-wrap: wrap;
+  }
+}
+
+.fb-token-beam-config__placeholder {
+  flex: 1;
+  margin: 0.5rem 0;
+}
+
+.fb-token-hud-button {
+  position: relative;
+}
+
+/* Keep the dial launcher and power palette in the native HUD's control column. */
+.fb-token-hud-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fb-token-hud-controls[hidden],
+.fb-token-hud-controls > [hidden] {
+  display: none;
+}
+
+.fb-token-hud-button.active,
+.fb-token-hud-button:hover {
+  text-shadow: 0 0 8px var(--color-shadow-primary, #ff6400);
+}
+
+.fb-token-hud-beam-palette {
+  position: absolute;
+  left: 42px;
+  top: 0;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 5px;
+  background: rgba(0, 0, 0, 0.7);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.fb-token-hud-beam-palette[hidden] {
+  display: none;
+}
+
+.fb-token-hud-beam-palette__item {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--color-border-dark, #111);
+  border-radius: 5px;
+  background: rgba(30, 30, 30, 0.9);
+  color: var(--color-text-light-highlight, #f0f0e0);
+  cursor: pointer;
+}
+
+.fb-token-hud-beam-palette__item i {
+  font-size: 16px;
+}
+
+.fb-token-hud-beam-palette__item span {
+  position: absolute;
+  right: 3px;
+  bottom: 1px;
+  font-size: 9px;
+  line-height: 1;
+}
+
+.fb-token-hud-beam-palette__item--active {
+  opacity: 1;
+  text-shadow: 0 0 8px var(--color-shadow-primary, #ff6400);
+}
+
+.fb-token-hud-beam-palette__item--inactive {
+  opacity: 0.65;
+  filter: grayscale(1);
+  text-shadow: none;
+}
+
+.fb-token-hud-beam-palette__item--inactive i {
+  font-weight: 400;
+}
+
+.fb-wall-config-launcher button {
+  width: 100%;
+}
+
+.fb-wall-beam-config {
+  padding: 0.75rem;
+}
+
+.fb-wall-beam-config {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fb-wall-beam-config__group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.fb-wall-beam-config__footer button {
+  width: 100%;
+}
+
+/* HUD Rune Dial restored from the old working implementation. */
+
+.fb-hud-dial-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fb-hud-dial-beam {
+  padding: 8px;
+}
+
+.fb-hud-dial-beam h3 {
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+.rune-dial-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+}
+
+.rune-dial-stage {
+  position: relative;
+  width: 360px;
+  height: 360px;
+}
+
+.rune-dial-stage .shadow {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .35);
+  border: 1px solid rgba(255, 255, 255, .08);
+}
+
+.rune-dial-stage img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+.rune-dial-rune {
+  transform-origin: 50% 50%;
+  transition: transform 120ms ease-out;
+}
+
+.rune-dial-placeholder {
+  position: absolute;
+  inset: 18%;
+  border-radius: 50%;
+  border: 2px dashed rgba(255, 255, 255, .25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 44px;
+  opacity: .85;
+}
+
+.rune-dial-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.rune-dial-controls button {
+  width: 220px;
+}
+
+.rune-dial-readout {
+  font-size: 14px;
+  opacity: .9;
+}
+
+.hud-dial-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.hud-dial-grid.one {
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+
+.hud-dial-grid.two {
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+}
+
+#foundry-beams-hud-dial-app {
+  background: rgba(80, 80, 85, 0.92);
+  border-radius: 10px;
+}
+
+.hud-dial-grid.fb-inactive .rune-dial-controls button {
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+.hud-dial-grid.fb-inactive .rune-dial-stage {
+  opacity: 0.75;
+}
+
+.fb-hud-activator-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+  min-height: 72px;
+}
+
+/* Keep the activator square even when Foundry's theme sets a generic button radius. */
+.fb-hud-dial-app .fb-hud-activator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  box-sizing: border-box;
+  flex: 0 0 72px;
+  min-width: 72px;
+  min-height: 72px;
+  padding: 0;
+  margin: 0;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0;
+  background: rgba(20, 20, 20, 0.65);
+  color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+}
+
+.fb-hud-activator img {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.fb-hud-activator-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 42px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.9);
+  pointer-events: none;
+}
+
+.fb-hud-activator [hidden] {
+  display: none;
+}
+
+/* Foundry's form-group layout must not override a material control's hidden state. */
+.fb-beam-config-row [hidden] {
+  display: none !important;
+}
+
+
+/* GM quick controls occupy the opposite side of the existing hover launcher. */
+.fb-gm-hover-hud {
+  position: fixed;
+  z-index: 10000;
+  width: 28px;
+  height: 28px;
+  transform: translateX(-100%);
+}
+.fb-gm-hover-hud button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  min-width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 6px;
+  background: rgba(20,20,20,.85);
+  color: rgba(255,255,255,.9);
+  cursor: pointer;
+}
+.fb-gm-hover-hud button:hover { background: rgba(65,65,65,.95); }
+.fb-gm-hover-hud button:disabled { opacity: .5; cursor: wait; }
+.fb-gm-hover-hud button.fb-gm-hover-on { color: #8ee39b; }
+.fb-gm-hover-panel {
+  position: absolute;
+  right: 100%;
+  top: 0;
+  padding-right: 6px;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+.fb-gm-hover-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 6px;
+  background: rgba(20,20,20,.85);
+}
+.fb-gm-hover-row > span {
+  width: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #eee;
+  font-size: 12px;
+}
+.fb-gm-hover-hud [hidden] { display: none !important; }
+
