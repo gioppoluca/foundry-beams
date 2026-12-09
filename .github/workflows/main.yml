@@ -72,6 +72,10 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v5
 
+      - name: Build Compendium Packs
+        shell: pwsh
+        run: ./tools/Build-Compendiums.ps1
+
       - name: Update CHANGELOG
         id: changelog
         uses: requarks/changelog-action@v1
@@ -169,7 +173,7 @@ jobs:
               "version": "${{ github.event.release.tag_name }}",
               "manifest": "https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/module.json",
               "notes": "${{ github.event.release.html_url }}",
-              "compatibility": { "minimum": "11", "verified": "14" },
+              "compatibility": { "minimum": "14", "verified": "14", "maximum": "14" },
               "changelog": ${{ toJSON(github.event.release.body) }}
             }
           }
@@ -183,7 +187,7 @@ jobs:
           method: "POST"
           headers: '{ "Content-Type": "application/json", "Authorization": "${{ secrets.FOUNDRY_API_TOKEN }}" }'
           accept: 200
-          body: '{"id": "foundry-beams", "dry-run": false, "release": { "version": "${{ github.event.release.tag_name }}", "manifest": "https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/module.json", "notes": "https://github.com/gioppoluca/foundry-beams/blob/master/CHANGELOG.md", "compatibility": { "minimum": "12", "verified": "13", "maximum": "13" } } }'
+          body: '{"id": "foundry-beams", "dry-run": false, "release": { "version": "${{ github.event.release.tag_name }}", "manifest": "https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/module.json", "notes": "https://github.com/gioppoluca/foundry-beams/blob/master/CHANGELOG.md", "compatibility": { "minimum": "14", "verified": "14", "maximum": "14" } } }'
           log-response: true
           timeout: 10000
       - name: "Use response"
