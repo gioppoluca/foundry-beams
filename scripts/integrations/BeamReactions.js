@@ -5,6 +5,7 @@
  * beam or wall update without blocking the refresh that published its event.
  * Hooks remain local; no graphical state or commands are broadcast here.
  */
+import { receiverAcceptsEmitter } from "../scene/BeamReceiverFilter.js";
 import { logger } from "../utils/logger.js";
 
 export class BeamReactions {
@@ -21,6 +22,7 @@ export class BeamReactions {
     if (event.phase !== "enter" && event.phase !== "exit") return Promise.resolve();
     const settings = event.reactionData ?? event.mirrorData;
     if (!(entering ? settings?.isReactive : settings?.isReactiveExit)) return Promise.resolve();
+    if (!receiverAcceptsEmitter(settings, event.originTokenUuid)) return Promise.resolve();
     const target = String(entering ? settings.macro ?? "" : settings.macroExit ?? "").trim();
     if (!target) return Promise.resolve();
 

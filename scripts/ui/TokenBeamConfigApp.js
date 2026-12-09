@@ -1,3 +1,5 @@
+import { prepareReceiverFilter, readReceiverFilter } from "../scene/BeamReceiverFilter.js";
+import { TokenAttachedWall } from "../scene/TokenAttachedWall.js";
 /**
  * Scene-backed beam editor for one token. This app edits outgoing definitions and Token receiver settings, both owned by the Scene.
  */
@@ -95,7 +97,7 @@ export class TokenBeamConfigApp extends HandlebarsApplicationMixin(ApplicationV2
     const definitions = this.#getBeams();
     // Keep selection by stable ID through re-renders; a removed tab falls back
     // to the first surviving beam. No selection state is persisted on the Scene.
-    if (!["receiver", "automation"].includes(this.tabGroups.beams) && !definitions.some(beam => beam.id === this.tabGroups.beams)) {
+    if (!["receiver", "automation", "wall"].includes(this.tabGroups.beams) && !definitions.some(beam => beam.id === this.tabGroups.beams)) {
       this.tabGroups.beams = definitions[0]?.id ?? "receiver";
     }
     const beams = definitions.map((beam, index) => this.#toViewModel(beam, index));
@@ -108,6 +110,9 @@ export class TokenBeamConfigApp extends HandlebarsApplicationMixin(ApplicationV2
         tabButtonId: `fb-receiver-tab-${this.tokenDocument.id}`, tabPanelId: `fb-receiver-panel-${this.tokenDocument.id}` },
       automation: { ...prepareBeamAutomation(this.tokenDocument, definitions), selected: this.tabGroups.beams === "automation",
         tabButtonId: `fb-automation-tab-${this.tokenDocument.id}`, tabPanelId: `fb-automation-panel-${this.tokenDocument.id}` },
+      receiverFilter: prepareReceiverFilter(this.scene, BeamTokenReactionStore.get(this.scene, this.tokenDocument.uuid)),
+      wall: { ...TokenAttachedWall.get(this.tokenDocument), selected: this.tabGroups.beams === "wall",
+        types: ["solid", "mirror", "lens"].map(value => ({ value, selected: value === TokenAttachedWall.get(this.tokenDocument).type })) },
       styleOptions: getStyleOptions()
     };
   }
@@ -120,6 +125,7 @@ export class TokenBeamConfigApp extends HandlebarsApplicationMixin(ApplicationV2
     }));
     tabs.push({ id: "receiver", label: "foundry-beams.TokenReceiver.Tab" });
     tabs.push({ id: "automation", label: "foundry-beams.Automation.Tab" });
+    tabs.push({ id: "wall", label: "Attached Wall" });
     return { tabs, initial: tabs[0]?.id };
   }
 
@@ -299,12 +305,20 @@ export class TokenBeamConfigApp extends HandlebarsApplicationMixin(ApplicationV2
     // target inputs are read directly so their saved text is not discarded.
     const receiver = form.querySelector("[data-beam-receiver]");
     const reaction = receiver ? BeamTokenReactionStore.normalize({
+      ...readReceiverFilter(receiver),
       isReactive: Boolean(receiver.querySelector('[name="receiverEnter"]')?.checked),
       macro: receiver.querySelector('[name="receiverEnterTarget"]')?.value ?? "",
       isReactiveExit: Boolean(receiver.querySelector('[name="receiverExit"]')?.checked),
       macroExit: receiver.querySelector('[name="receiverExitTarget"]')?.value ?? ""
     }) : null;
 
+    const wallPanel = form.querySelector("[data-attached-wall]");
+    const wallConfig = wallPanel ? TokenAttachedWall.normalize({
+      enabled: wallPanel.querySelector('[name="wallEnabled"]').checked,
+      type: wallPanel.querySelector('[name="wallType"]').value,
+      angle: wallPanel.querySelector('[name="wallAngle"]').value,
+      rotationOffset: wallPanel.querySelector('[name="wallRotationOffset"]').value
+    }) : null;
     const automation = readBeamAutomation(form.querySelector("[data-beam-automation]"), this.#getBeams());
     if (automation && !game.user.isGM) throw new Error("Only a GM can configure beam automations.");
     const rows = Array.from(form.querySelectorAll("[data-beam-id]"));
@@ -320,6 +334,7 @@ export class TokenBeamConfigApp extends HandlebarsApplicationMixin(ApplicationV2
       });
     }
 
+    if (wallConfig) await TokenAttachedWall.configure(this.tokenDocument, wallConfig);
     if (reaction) await BeamService.configureTokenBeamReaction(this.tokenDocument, reaction, { scene: this.scene, refresh: false });
     if (automation) await this.tokenDocument.setFlag(MODULE_ID, "turnAutomation", automation);
 
@@ -495,6 +510,9 @@ export class TokenBeamConfigApp extends HandlebarsApplicationMixin(ApplicationV2
         { value: 2, label: game.i18n.localize("foundry-beams.Settings.ControlHudModeRotation"), selected: Number(hud.controlHudMode ?? 0) === 2 },
         { value: 3, label: game.i18n.localize("foundry-beams.Settings.ControlHudModeBoth"), selected: Number(hud.controlHudMode ?? 0) === 3 }
       ],
+      receiverFilter: prepareReceiverFilter(this.scene, BeamTokenReactionStore.get(this.scene, this.tokenDocument.uuid)),
+      wall: { ...TokenAttachedWall.get(this.tokenDocument), selected: this.tabGroups.beams === "wall",
+        types: ["solid", "mirror", "lens"].map(value => ({ value, selected: value === TokenAttachedWall.get(this.tokenDocument).type })) },
       styleOptions: getStyleOptions().map(option => ({
         ...option,
         selected: option.type === (beam.style?.type ?? DEFAULT_BEAM_STYLE)

@@ -316,7 +316,7 @@ function getOpticalCollisions(origin, destination, elevation, level) {
   const edges = level.edges.getEdges(rect, {
     includeInnerBounds: false, includeOuterBounds: false,
     collisionTest: edge => edge.type === "wall" && isRelevantEdge(edge, elevation)
-      && (isMirrorEdge(edge) || wallDeflection(getEdgeWallDocument(edge)) !== null)
+      && (isAttachedSolidEdge(edge) || isMirrorEdge(edge) || wallDeflection(getEdgeWallDocument(edge)) !== null)
   });
   const collisions = [];
   const rayEdge = new foundry.canvas.geometry.edges.Edge(origin, destination);
@@ -336,8 +336,15 @@ export function isBeamLineBlocked(origin, destination, level) {
     || getOpticalCollisions(origin, destination, elevation, level)
       .some(collision => {
         const edge = [...collision.edges][0];
-        return isMirrorEdge(edge) || Math.abs(wallDeflection(getEdgeWallDocument(edge))) > 1e-8;
+        return isAttachedSolidEdge(edge) || isMirrorEdge(edge) || Math.abs(wallDeflection(getEdgeWallDocument(edge))) > 1e-8;
       });
+}
+
+/** Attached solids stop a beam at the first Terrain segment, independently of native LIMITED vision. */
+function isAttachedSolidEdge(edge) {
+  const wall = getEdgeWallDocument(edge);
+  return wall?.getFlag?.(MODULE_ID, "attachedWall")?.type === "solid"
+    && !(wall.door && wall.ds === CONST.WALL_DOOR_STATES.OPEN);
 }
 
 /** Mirror optics apply independently of native sight/light restrictions; open doors do not reflect. */

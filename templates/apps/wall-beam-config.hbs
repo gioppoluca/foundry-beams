@@ -48,6 +48,26 @@
     </div>
   </fieldset>
 
+
+        <fieldset class="fb-token-receiver__group">
+          <legend>Emitter filter</legend>
+          <div class="form-group">
+            <label>Only react to selected emitters</label>
+            <input type="checkbox" name="filterEmitters" {{checked receiverFilter.filterEmitters}} />
+          </div>
+          <div style="max-height: 160px; overflow-y: auto;">
+            {{#each receiverFilter.emitters}}
+              <div class="form-group">
+                <label>{{label}}</label>
+                <input type="checkbox" name="emitterTokenUuid" value="{{uuid}}" {{checked selected}} />
+              </div>
+            {{else}}
+              <p class="hint">No beam emitters in this Scene.</p>
+            {{/each}}
+          </div>
+          <p class="hint">Applies to enter and exit actions, for all beams emitted by the selected tokens. Disabled: react to every emitter. Enabled with no selection: react to none. Changing this filter does not replay existing contacts.</p>
+        </fieldset>
+
   <footer class="fb-wall-beam-config__footer">
     <button type="button" data-action="saveWallBeamConfig">
       <i class="fas fa-save"></i> {{localize "foundry-beams.WallBeamConfig.Save"}}

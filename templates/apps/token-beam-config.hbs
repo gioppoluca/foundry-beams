@@ -26,9 +26,32 @@
               data-action="tab" data-group="beams" data-tab="automation" role="tab"
               aria-controls="{{automation.tabPanelId}}" aria-selected="{{#if automation.selected}}true{{else}}false{{/if}}"
               tabindex="{{#if automation.selected}}0{{else}}-1{{/if}}">{{localize "foundry-beams.Automation.Tab"}}</button>
+      <button type="button" id="fb-wall-tab" class="item {{#if wall.selected}}active{{/if}}"
+              data-action="tab" data-group="beams" data-tab="wall" role="tab" aria-controls="fb-wall-panel"
+              aria-selected="{{#if wall.selected}}true{{else}}false{{/if}}"
+              tabindex="{{#if wall.selected}}0{{else}}-1{{/if}}">Attached Wall</button>
     </nav>
 
     <div class="fb-token-beam-config__list">
+      <fieldset id="fb-wall-panel" class="tab {{#if wall.selected}}active{{/if}}" data-attached-wall
+                data-group="beams" data-tab="wall" role="tabpanel" aria-labelledby="fb-wall-tab">
+        <legend>Attached Wall</legend>
+        <div class="form-group"><label>Enabled</label>
+          <input type="checkbox" name="wallEnabled" {{#if wall.enabled}}checked{{/if}} />
+        </div>
+        <div class="form-group"><label>Beam interaction</label>
+          <select name="wallType">{{#each wall.types}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{value}}</option>{{/each}}</select>
+        </div>
+        <div class="form-group"><label>Wall rotation offset (degrees)</label>
+          <input type="number" name="wallRotationOffset" step="any" value="{{wall.rotationOffset}}" required />
+          <p class="hint">Added to token rotation. Use 90 for a vertical wall at token rotation zero. This does not change the lens deflection angle.</p>
+        </div>
+        <div class="form-group"><label>Lens deflection angle (degrees)</label>
+          <input type="number" name="wallAngle" min="-180" max="180" step="any" value="{{wall.angle}}" required />
+        </div>
+        <p class="hint">Solid and mirror use native Terrain walls. Lens walls allow sight and light through. All types block movement and sound. Solid stops beams at the first contact; mirror reflects; lens applies the angle above.</p>
+        <p class="hint">The wall crosses the token center at the configured rotation offset, spans its width and follows its position, rotation, size and level. The token ignores its own wall during native movement; other walls still apply. Disabling it or deleting the token removes the wall. Configure this wall here: managed properties are restored when the token changes.</p>
+      </fieldset>
       {{#each beams}}
         <fieldset id="{{tabPanelId}}" class="tab fb-beam-config-row {{#if selected}}active{{/if}}"
                   data-beam-id="{{id}}" data-group="beams" data-tab="{{id}}"
@@ -261,6 +284,26 @@
                 aria-labelledby="{{receiver.tabButtonId}}">
         <legend>{{localize "foundry-beams.TokenReceiver.Title"}}</legend>
         <p class="notes fb-token-receiver__hint">{{localize "foundry-beams.TokenReceiver.Hint"}}</p>
+
+        <fieldset class="fb-token-receiver__group">
+          <legend>Emitter filter</legend>
+          <div class="form-group">
+            <label>Only react to selected emitters</label>
+            <input type="checkbox" name="filterEmitters" {{checked receiverFilter.filterEmitters}} />
+          </div>
+          <div style="max-height: 160px; overflow-y: auto;">
+            {{#each receiverFilter.emitters}}
+              <div class="form-group">
+                <label>{{label}}</label>
+                <input type="checkbox" name="emitterTokenUuid" value="{{uuid}}" {{checked selected}} />
+              </div>
+            {{else}}
+              <p class="hint">No beam emitters in this Scene.</p>
+            {{/each}}
+          </div>
+          <p class="hint">Applies to enter and exit actions, for all beams emitted by the selected tokens. Disabled: react to every emitter. Enabled with no selection: react to none. Changing this filter does not replay existing contacts.</p>
+        </fieldset>
+
 
         <fieldset class="fb-token-receiver__group">
           <legend>{{localize "foundry-beams.TokenReceiver.Enter"}}</legend>

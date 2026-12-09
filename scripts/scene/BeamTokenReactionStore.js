@@ -1,8 +1,9 @@
+import { normalizeReceiverFilter } from "./BeamReceiverFilter.js";
 /** GM-owned receiver configuration. Token motion never rewrites this Scene flag. */
 import { MODULE_ID } from "../utils/constants.js";
 
 export const TOKEN_REACTIONS_KEY = "tokenReactions";
-export const DEFAULT_TOKEN_REACTION = Object.freeze({ isReactive: false, macro: "", isReactiveExit: false, macroExit: "" });
+export const DEFAULT_TOKEN_REACTION = Object.freeze({ isReactive: false, macro: "", isReactiveExit: false, macroExit: "", filterEmitters: false, emitterTokenUuids: Object.freeze([]) });
 
 export class BeamTokenReactionStore {
   /** Read detached entries; an array keeps Token UUID dots out of Foundry update paths. */
@@ -31,6 +32,7 @@ export class BeamTokenReactionStore {
       if (typeof config[key] !== typeof DEFAULT_TOKEN_REACTION[key]) throw new Error("Invalid Token receiver field: " + key);
     }
     const clean = { ...DEFAULT_TOKEN_REACTION, ...config };
+    Object.assign(clean, normalizeReceiverFilter(config));
     clean.macro = clean.macro.trim(); clean.macroExit = clean.macroExit.trim();
     if (clean.macro.length > 2048 || clean.macroExit.length > 2048) throw new Error("Token receiver target is too long.");
     if ((clean.isReactive && !clean.macro) || (clean.isReactiveExit && !clean.macroExit)) throw new Error("Enabled Token reactions need a Macro or Tile target.");
@@ -43,7 +45,7 @@ export class BeamTokenReactionStore {
     const existing = current.find(item => item.tokenUuid === tokenUuid);
     if (existing && JSON.stringify(existing.config) === JSON.stringify(clean)) return clean;
     const entries = current.filter(item => item.tokenUuid !== tokenUuid);
-    if (clean.isReactive || clean.isReactiveExit || clean.macro || clean.macroExit) entries.push({ tokenUuid, config: clean });
+    if (clean.isReactive || clean.isReactiveExit || clean.macro || clean.macroExit || clean.filterEmitters || clean.emitterTokenUuids.length) entries.push({ tokenUuid, config: clean });
     await this.replaceAll(scene, entries);
     return clean;
   }

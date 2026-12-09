@@ -1,4 +1,5 @@
 /** V14 lifecycle. Definitions synchronize through Scene flags on every client. */
+import { TokenAttachedWall } from "./scene/TokenAttachedWall.js";
 import { MODULE_ID, FLAGS_KEY } from "./utils/constants.js";
 import { logger } from "./utils/logger.js";
 import { registerSettings } from "./settings.js";
@@ -35,6 +36,7 @@ function refresh(force = false) {
  * Document hooks drive committed paths; wall hooks enqueue actions without awaiting user macros.
  */
 export function registerHooks() {
+  TokenAttachedWall.registerHooks();
   Hooks.once("init", () => {
     registerSettings();
     BeamStyleRegistry.registerDefaults();

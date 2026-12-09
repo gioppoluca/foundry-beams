@@ -1,3 +1,4 @@
+import { normalizeReceiverFilter, prepareReceiverFilter, readReceiverFilter } from "../scene/BeamReceiverFilter.js";
 /** V14 wall behavior editor. */
 import { MODULE_ID } from "../utils/constants.js";
 import { isTransparentBeamWall } from "../scene/BeamWallOptics.js";
@@ -51,6 +52,7 @@ export class WallBeamConfigApp extends HandlebarsApplicationMixin(ApplicationV2)
         ...(await super._prepareContext(options)),
         wallId: this.wallDocument?.id ?? "",
         canDeflect: isTransparentBeamWall(this.wallDocument),
+        receiverFilter: prepareReceiverFilter(this.wallDocument.parent, readWallBeamConfig(this.wallDocument)),
         config: readWallBeamConfig(this.wallDocument)
       };
     }
@@ -103,6 +105,7 @@ function readWallBeamConfig(wallDocument) {
  */
 function readWallBeamConfigForm(form) {
   return normalizeWallBeamConfig({
+    ...readReceiverFilter(form),
     isDeflector: form.querySelector('[name="isDeflector"]')?.checked,
     deflectionAngle: form.querySelector('[name="deflectionAngle"]')?.value,
     isMirror: form.querySelector('[name="isMirror"]')?.checked,
@@ -121,6 +124,7 @@ function normalizeWallBeamConfig(data = {}) {
   if (!Number.isFinite(angle) || Math.abs(angle) > 180) throw new Error("Deflection angle must be between -180 and 180 degrees.");
   if (data.isDeflector && data.isMirror) throw new Error("A wall cannot both reflect and transmit a beam.");
   return {
+    ...normalizeReceiverFilter(data),
     isDeflector: Boolean(data.isDeflector), deflectionAngle: angle,
     isMirror: Boolean(data.isMirror),
     isReactive: Boolean(data.isReactive),

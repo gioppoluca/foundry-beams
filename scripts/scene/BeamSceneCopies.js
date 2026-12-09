@@ -85,10 +85,21 @@ export class BeamSceneCopies {
       ids.add(next.id); byNewId.set(next.id, next); bindings.set(beam.id, next);
       return next;
     });
+    const emitterUuids = new Map(source.map((beam, index) => [beam.originTokenUuid, definitions[index].originTokenUuid]));
+    const remapFilter = config => config?.emitterTokenUuids ? { ...config,
+      emitterTokenUuids: config.emitterTokenUuids.map(uuid => emitterUuids.get(uuid) ?? uuid)
+    } : config;
+    const walls = [];
+    for (const wall of scene.walls) {
+      const config = wall.getFlag(MODULE_ID, "mirror");
+      const mapped = remapFilter(config);
+      if (JSON.stringify(mapped) !== JSON.stringify(config)) walls.push({ _id: wall.id,
+        [`flags.${MODULE_ID}.mirror.emitterTokenUuids`]: mapped.emitterTokenUuids });
+    }
     const reactions = BeamTokenReactionStore.getAll(scene).map(entry => {
       const token = this.#emitter(scene, entry.tokenUuid);
       emitters.set(token.uuid, token);
-      return { tokenUuid: token.uuid, config: BeamTokenReactionStore.normalize(entry.config) };
+      return { tokenUuid: token.uuid, config: BeamTokenReactionStore.normalize(remapFilter(entry.config)) };
     });
     if (new Set(reactions.map(entry => entry.tokenUuid)).size !== reactions.length) throw new Error("Scene copy has duplicate receiver bindings.");
     const regions = [];
@@ -103,12 +114,13 @@ export class BeamSceneCopies {
         ...foundry.utils.deepClone(flag), beamId: beam.id, originTokenUuid: beam.originTokenUuid, ordinal: beam.ordinal
       } });
     }
-    return { definitions, regions, reactions, emitters: [...emitters.values()] };
+    return { definitions, regions, walls, reactions, emitters: [...emitters.values()] };
   }
 
   /** Rewrite only module-owned Region identity/area; native copied behavior Documents keep their configuration. */
   static async applyRegions(scene, plan) {
     if (plan.regions.length) await scene.updateEmbeddedDocuments("Region", plan.regions);
+    if (plan.walls.length) await scene.updateEmbeddedDocuments("Wall", plan.walls);
   }
 
   /** Resolve an exact copied source marker, or an unchanged embedded ID with no conflicting source marker. */
