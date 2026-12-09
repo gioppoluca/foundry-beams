@@ -1,7 +1,8 @@
 # Generated Foundry compendium databases (repository only)
 /packs/
 /.packs-temp/
-docs/
+doc/*.md
+doc/examples/
 foundry-beams*.zip
 
 /**/GENERATION_PROMPTS.md
