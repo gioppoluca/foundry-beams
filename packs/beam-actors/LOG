@@ -1,7 +1,0 @@
-2026/12/08-11:45:12.284 86144 Recovering log #66
-2026/12/08-11:45:12.357 86144 Delete type=0 #66
-2026/12/08-11:45:12.357 86144 Delete type=3 #65
-2026/12/08-17:39:29.969 7f4b8 Level-0 table #70: started
-2026/12/08-17:39:29.969 7f4b8 Level-0 table #70: 0 bytes OK
-2026/12/08-17:39:30.002 7f4b8 Delete type=0 #68
-2026/12/08-17:39:30.003 7f4b8 Manual compaction at level-0 from '!actors!0huGJLTMzbt3UKSd' @ 72057594037927935 : 1 .. '!actors!zBke48JVH0UaAOde' @ 0 : 0; will stop at (end)
